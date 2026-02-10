@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://&lt;your-github-username&gt;.github.io/&lt;your-repo-name&gt;/</loc>
+        <lastmod>2026-02-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://&lt;your-github-username&gt;.github.io/&lt;your-repo-name&gt;/"/>
+    </url>
+    <url>
+        <loc>https://&lt;your-github-username&gt;.github.io/&lt;your-repo-name&gt;/AHU_Model/</loc>
+        <lastmod>2026-02-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://&lt;your-github-username&gt;.github.io/&lt;your-repo-name&gt;/AHU_Model/"/>
+    </url>
+    <url>
+        <loc>https://&lt;your-github-username&gt;.github.io/&lt;your-repo-name&gt;/Terminal/</loc>
+        <lastmod>2026-02-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://&lt;your-github-username&gt;.github.io/&lt;your-repo-name&gt;/Terminal/"/>
+    </url>
+</urlset>

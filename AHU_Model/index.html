@@ -1,0 +1,2793 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://<your-github-username>.github.io/<your-repo-name>/AHU_Model/">
+      
+      
+        <link rel="prev" href="../Terminal/">
+      
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.34">
+    
+    
+      
+        <title>Air Handling Unit - Cynergy Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.35f28582.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../assets/css/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#modello-termodinamico-di-unita-di-trattamento-aria-ahu" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Cynergy Docs" class="md-header__button md-logo" aria-label="Cynergy Docs" data-md-component="logo">
+      
+  <img src="../assets/images/favicon.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Cynergy Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Air Handling Unit
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/<your-github-username>/<your-repo-name>" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    <your-github-username>/<your-repo-name>
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Cynergy Docs" class="md-nav__button md-logo" aria-label="Cynergy Docs" data-md-component="logo">
+      
+  <img src="../assets/images/favicon.png" alt="logo">
+
+    </a>
+    Cynergy Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/<your-github-username>/<your-repo-name>" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    <your-github-username>/<your-repo-name>
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Terminal/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Terminal
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Air Handling Unit
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Air Handling Unit
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#panoramica" class="md-nav__link">
+    <span class="md-ellipsis">
+      Panoramica
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#struttura-dello-script" class="md-nav__link">
+    <span class="md-ellipsis">
+      Struttura dello Script
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Struttura dello Script">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-funzioni-psicrometriche-di-base" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Funzioni Psicrometriche di Base
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Funzioni Psicrometriche di Base">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pressione-di-vapore-saturo-sat_vapor_pressure_pa" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pressione di Vapore Saturo (sat_vapor_pressure_pa)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rapporto-di-umidita-humidity_ratio_saturation-humidity_ratio_from_t_rh" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rapporto di Umidità (humidity_ratio_saturation, humidity_ratio_from_t_rh)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#entalpia-dellaria-umida-moist_air_enthalpy_jpkg" class="md-nav__link">
+    <span class="md-ellipsis">
+      Entalpia dell'Aria Umida (moist_air_enthalpy_jpkg)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#densita-dellaria-umida-air_density_kgm3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Densità dell'Aria Umida (air_density_kgm3)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#temperatura-di-rugiada-dewpoint_from_w" class="md-nav__link">
+    <span class="md-ellipsis">
+      Temperatura di Rugiada (dewpoint_from_w)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#processo-fisico-step-by-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      Processo Fisico Step-by-Step
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Processo Fisico Step-by-Step">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-condizioni-al-contorno-boundary-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 1: Condizioni al Contorno (Boundary Conditions)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-calcolo-delle-portate-volumetriche" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 2: Calcolo delle Portate Volumetriche
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-calcolo-potenze-ventilatori" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 3: Calcolo Potenze Ventilatori
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-recuperatore-di-calore-heat-recovery" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 4: Recuperatore di Calore (Heat Recovery)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-miscelazione-aria-esterna-ricircolo-mixing" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 5: Miscelazione Aria Esterna + Ricircolo (Mixing)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-rilevamento-modalita-operativa" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 6: Rilevamento Modalità Operativa
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-7-batteria-pre-heatingcooling-coil" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 7: Batteria PRE (Heating/Cooling Coil)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="STEP 7: Batteria PRE (Heating/Cooling Coil)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#modalita-raffreddamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modalità Raffreddamento
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modalita-riscaldamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modalità Riscaldamento
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-8-umidificatore-humidifier" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 8: Umidificatore (Humidifier)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="STEP 8: Umidificatore (Humidifier)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#umidificatore-adiabatico-umi_vapfalse" class="md-nav__link">
+    <span class="md-ellipsis">
+      Umidificatore Adiabatico (umi_vap=False)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#umidificatore-a-vapore-umi_vaptrue" class="md-nav__link">
+    <span class="md-ellipsis">
+      Umidificatore a Vapore (umi_vap=True)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-9-batteria-post-post-heatingpost-cooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 9: Batteria POST (Post-Heating/Post-Cooling)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-10-compensazione-calore-ventilatore-mandata" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 10: Compensazione Calore Ventilatore Mandata
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-11-potenza-ceduta-allambiente" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 11: Potenza Ceduta all'Ambiente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-12-consumi-elettrici" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 12: Consumi Elettrici
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-13-verifiche-termodinamiche" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 13: Verifiche Termodinamiche
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#output-del-modello" class="md-nav__link">
+    <span class="md-ellipsis">
+      Output del Modello
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Output del Modello">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#grandezze-principali" class="md-nav__link">
+    <span class="md-ellipsis">
+      Grandezze Principali
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dictionary-debug" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dictionary debug
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lista-warnings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lista warnings
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visualizzazione-diagramma-psicrometrico" class="md-nav__link">
+    <span class="md-ellipsis">
+      Visualizzazione: Diagramma Psicrometrico
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Visualizzazione: Diagramma Psicrometrico">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cosa-rappresenta" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cosa Rappresenta
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#generazione-matplotlib-plot_psychrometric_process" class="md-nav__link">
+    <span class="md-ellipsis">
+      Generazione Matplotlib (plot_psychrometric_process)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#generazione-echarts-plot_psychrometric_process_echarts" class="md-nav__link">
+    <span class="md-ellipsis">
+      Generazione ECharts (plot_psychrometric_process_echarts)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lettura-fisica-dei-segmenti" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lettura fisica dei segmenti
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#esempio-pratico" class="md-nav__link">
+    <span class="md-ellipsis">
+      Esempio Pratico
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Esempio Pratico">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#scenario-giornata-estiva-con-raffreddamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      Scenario: Giornata Estiva con Raffreddamento
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#condizioni-aria-esterna-oda-outdoor-air" class="md-nav__link">
+    <span class="md-ellipsis">
+      Condizioni Aria Esterna (ODA - Outdoor Air)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#condizioni-aria-di-ripresaestratta-eta-exhaustreturn-air" class="md-nav__link">
+    <span class="md-ellipsis">
+      Condizioni Aria di Ripresa/Estratta (ETA - Exhaust/Return Air)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#condizioni-aria-di-mandata-sup-supply-air" class="md-nav__link">
+    <span class="md-ellipsis">
+      Condizioni Aria di Mandata (SUP - Supply Air)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#setpoint-di-processo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Setpoint di Processo
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#portate-daria" class="md-nav__link">
+    <span class="md-ellipsis">
+      Portate d'Aria
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ricircolo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ricircolo
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#potenze-elettriche" class="md-nav__link">
+    <span class="md-ellipsis">
+      Potenze Elettriche
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sequenza-fisica-attesa" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sequenza Fisica Attesa
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configurazione-avanzata" class="md-nav__link">
+    <span class="md-ellipsis">
+      Configurazione Avanzata
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Configurazione Avanzata">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#parametri-chiave-in-ahuparams" class="md-nav__link">
+    <span class="md-ellipsis">
+      Parametri Chiave in AHUParams
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parametri Chiave in AHUParams">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#recuperatore" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recuperatore
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#umidificatore" class="md-nav__link">
+    <span class="md-ellipsis">
+      Umidificatore
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#batterie" class="md-nav__link">
+    <span class="md-ellipsis">
+      Batterie
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ventilatori" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ventilatori
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#soglie-di-rilevamento-logica" class="md-nav__link">
+    <span class="md-ellipsis">
+      Soglie di Rilevamento Logica
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limitazioni-e-assunzioni" class="md-nav__link">
+    <span class="md-ellipsis">
+      Limitazioni e Assunzioni
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Limitazioni e Assunzioni">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#semplificazioni-fisiche-del-modello" class="md-nav__link">
+    <span class="md-ellipsis">
+      Semplificazioni Fisiche del Modello
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#range-di-validita-consigliato" class="md-nav__link">
+    <span class="md-ellipsis">
+      Range di Validità Consigliato
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#controlli-di-sicurezza-implementati" class="md-nav__link">
+    <span class="md-ellipsis">
+      Controlli di Sicurezza Implementati
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#uso-pratico" class="md-nav__link">
+    <span class="md-ellipsis">
+      Uso Pratico
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Uso Pratico">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#audit-energetico-orariogiornaliero" class="md-nav__link">
+    <span class="md-ellipsis">
+      Audit Energetico Orario/Giornaliero
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ottimizzazione-recuperatore" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ottimizzazione Recuperatore
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#analisi-parametrica-del-ricircolo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Analisi Parametrica del Ricircolo
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#caso-data-driven-parametri-minimi-da-monitorare" class="md-nav__link">
+    <span class="md-ellipsis">
+      Caso Data-Driven parametri minimi da monitorare
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusioni" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conclusioni
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#panoramica" class="md-nav__link">
+    <span class="md-ellipsis">
+      Panoramica
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#struttura-dello-script" class="md-nav__link">
+    <span class="md-ellipsis">
+      Struttura dello Script
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Struttura dello Script">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-funzioni-psicrometriche-di-base" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Funzioni Psicrometriche di Base
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Funzioni Psicrometriche di Base">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pressione-di-vapore-saturo-sat_vapor_pressure_pa" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pressione di Vapore Saturo (sat_vapor_pressure_pa)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rapporto-di-umidita-humidity_ratio_saturation-humidity_ratio_from_t_rh" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rapporto di Umidità (humidity_ratio_saturation, humidity_ratio_from_t_rh)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#entalpia-dellaria-umida-moist_air_enthalpy_jpkg" class="md-nav__link">
+    <span class="md-ellipsis">
+      Entalpia dell'Aria Umida (moist_air_enthalpy_jpkg)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#densita-dellaria-umida-air_density_kgm3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Densità dell'Aria Umida (air_density_kgm3)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#temperatura-di-rugiada-dewpoint_from_w" class="md-nav__link">
+    <span class="md-ellipsis">
+      Temperatura di Rugiada (dewpoint_from_w)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#processo-fisico-step-by-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      Processo Fisico Step-by-Step
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Processo Fisico Step-by-Step">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-condizioni-al-contorno-boundary-conditions" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 1: Condizioni al Contorno (Boundary Conditions)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-calcolo-delle-portate-volumetriche" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 2: Calcolo delle Portate Volumetriche
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-calcolo-potenze-ventilatori" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 3: Calcolo Potenze Ventilatori
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-recuperatore-di-calore-heat-recovery" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 4: Recuperatore di Calore (Heat Recovery)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-miscelazione-aria-esterna-ricircolo-mixing" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 5: Miscelazione Aria Esterna + Ricircolo (Mixing)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-rilevamento-modalita-operativa" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 6: Rilevamento Modalità Operativa
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-7-batteria-pre-heatingcooling-coil" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 7: Batteria PRE (Heating/Cooling Coil)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="STEP 7: Batteria PRE (Heating/Cooling Coil)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#modalita-raffreddamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modalità Raffreddamento
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modalita-riscaldamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modalità Riscaldamento
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-8-umidificatore-humidifier" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 8: Umidificatore (Humidifier)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="STEP 8: Umidificatore (Humidifier)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#umidificatore-adiabatico-umi_vapfalse" class="md-nav__link">
+    <span class="md-ellipsis">
+      Umidificatore Adiabatico (umi_vap=False)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#umidificatore-a-vapore-umi_vaptrue" class="md-nav__link">
+    <span class="md-ellipsis">
+      Umidificatore a Vapore (umi_vap=True)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-9-batteria-post-post-heatingpost-cooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 9: Batteria POST (Post-Heating/Post-Cooling)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-10-compensazione-calore-ventilatore-mandata" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 10: Compensazione Calore Ventilatore Mandata
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-11-potenza-ceduta-allambiente" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 11: Potenza Ceduta all'Ambiente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-12-consumi-elettrici" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 12: Consumi Elettrici
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-13-verifiche-termodinamiche" class="md-nav__link">
+    <span class="md-ellipsis">
+      STEP 13: Verifiche Termodinamiche
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#output-del-modello" class="md-nav__link">
+    <span class="md-ellipsis">
+      Output del Modello
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Output del Modello">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#grandezze-principali" class="md-nav__link">
+    <span class="md-ellipsis">
+      Grandezze Principali
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dictionary-debug" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dictionary debug
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lista-warnings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lista warnings
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visualizzazione-diagramma-psicrometrico" class="md-nav__link">
+    <span class="md-ellipsis">
+      Visualizzazione: Diagramma Psicrometrico
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Visualizzazione: Diagramma Psicrometrico">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cosa-rappresenta" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cosa Rappresenta
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#generazione-matplotlib-plot_psychrometric_process" class="md-nav__link">
+    <span class="md-ellipsis">
+      Generazione Matplotlib (plot_psychrometric_process)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#generazione-echarts-plot_psychrometric_process_echarts" class="md-nav__link">
+    <span class="md-ellipsis">
+      Generazione ECharts (plot_psychrometric_process_echarts)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lettura-fisica-dei-segmenti" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lettura fisica dei segmenti
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#esempio-pratico" class="md-nav__link">
+    <span class="md-ellipsis">
+      Esempio Pratico
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Esempio Pratico">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#scenario-giornata-estiva-con-raffreddamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      Scenario: Giornata Estiva con Raffreddamento
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#condizioni-aria-esterna-oda-outdoor-air" class="md-nav__link">
+    <span class="md-ellipsis">
+      Condizioni Aria Esterna (ODA - Outdoor Air)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#condizioni-aria-di-ripresaestratta-eta-exhaustreturn-air" class="md-nav__link">
+    <span class="md-ellipsis">
+      Condizioni Aria di Ripresa/Estratta (ETA - Exhaust/Return Air)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#condizioni-aria-di-mandata-sup-supply-air" class="md-nav__link">
+    <span class="md-ellipsis">
+      Condizioni Aria di Mandata (SUP - Supply Air)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#setpoint-di-processo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Setpoint di Processo
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#portate-daria" class="md-nav__link">
+    <span class="md-ellipsis">
+      Portate d'Aria
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ricircolo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ricircolo
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#potenze-elettriche" class="md-nav__link">
+    <span class="md-ellipsis">
+      Potenze Elettriche
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sequenza-fisica-attesa" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sequenza Fisica Attesa
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configurazione-avanzata" class="md-nav__link">
+    <span class="md-ellipsis">
+      Configurazione Avanzata
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Configurazione Avanzata">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#parametri-chiave-in-ahuparams" class="md-nav__link">
+    <span class="md-ellipsis">
+      Parametri Chiave in AHUParams
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parametri Chiave in AHUParams">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#recuperatore" class="md-nav__link">
+    <span class="md-ellipsis">
+      Recuperatore
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#umidificatore" class="md-nav__link">
+    <span class="md-ellipsis">
+      Umidificatore
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#batterie" class="md-nav__link">
+    <span class="md-ellipsis">
+      Batterie
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ventilatori" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ventilatori
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#soglie-di-rilevamento-logica" class="md-nav__link">
+    <span class="md-ellipsis">
+      Soglie di Rilevamento Logica
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limitazioni-e-assunzioni" class="md-nav__link">
+    <span class="md-ellipsis">
+      Limitazioni e Assunzioni
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Limitazioni e Assunzioni">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#semplificazioni-fisiche-del-modello" class="md-nav__link">
+    <span class="md-ellipsis">
+      Semplificazioni Fisiche del Modello
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#range-di-validita-consigliato" class="md-nav__link">
+    <span class="md-ellipsis">
+      Range di Validità Consigliato
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#controlli-di-sicurezza-implementati" class="md-nav__link">
+    <span class="md-ellipsis">
+      Controlli di Sicurezza Implementati
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#uso-pratico" class="md-nav__link">
+    <span class="md-ellipsis">
+      Uso Pratico
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Uso Pratico">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#audit-energetico-orariogiornaliero" class="md-nav__link">
+    <span class="md-ellipsis">
+      Audit Energetico Orario/Giornaliero
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ottimizzazione-recuperatore" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ottimizzazione Recuperatore
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#analisi-parametrica-del-ricircolo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Analisi Parametrica del Ricircolo
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#caso-data-driven-parametri-minimi-da-monitorare" class="md-nav__link">
+    <span class="md-ellipsis">
+      Caso Data-Driven parametri minimi da monitorare
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusioni" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conclusioni
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/<your-github-username>/<your-repo-name>/edit/master/docs/AHU_Model.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<style>
+.md-content h1,
+.md-content h2 {
+  color: #c62828;
+}
+</style>
+
+<h1 id="modello-termodinamico-di-unita-di-trattamento-aria-ahu">Modello Termodinamico di Unità di Trattamento Aria (AHU)<a class="headerlink" href="#modello-termodinamico-di-unita-di-trattamento-aria-ahu" title="Permanent link">&para;</a></h1>
+<h2 id="panoramica">Panoramica<a class="headerlink" href="#panoramica" title="Permanent link">&para;</a></h2>
+<p>Questo script Python simula il comportamento fisico di un'Unità di Trattamento Aria (AHU - Air Handling Unit) utilizzata negli impianti HVAC (riscaldamento, ventilazione e condizionamento). Il modello traccia le trasformazioni termodinamiche dell'aria attraverso varie sezioni dell'unità, calcolando temperature, umidità, entalpie e consumi energetici.</p>
+<hr />
+<h2 id="struttura-dello-script">Struttura dello Script<a class="headerlink" href="#struttura-dello-script" title="Permanent link">&para;</a></h2>
+<h3 id="1-funzioni-psicrometriche-di-base">1. <strong>Funzioni Psicrometriche di Base</strong><a class="headerlink" href="#1-funzioni-psicrometriche-di-base" title="Permanent link">&para;</a></h3>
+<p>Il cuore dello script sono le funzioni che descrivono le proprietà dell'aria umida:</p>
+<h4 id="pressione-di-vapore-saturo-sat_vapor_pressure_pa"><strong>Pressione di Vapore Saturo</strong> (<code>sat_vapor_pressure_pa</code>)<a class="headerlink" href="#pressione-di-vapore-saturo-sat_vapor_pressure_pa" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Calcola la pressione massima di vapore che può esistere nell'aria a una data temperatura</li>
+<li>Usa l'approssimazione di Tetens: </li>
+</ul>
+<p><strong><code>p_ws = 610.94 * exp(17.625*T/(T + 243.04))</code></strong></p>
+<p>tale approssimazione permette di stimare la, la pressione del vapore saturo necessaria per determinare il punto di rugiada e l'umidità relativa.</p>
+<div class="highlight"><pre><span></span><code>- Temperatura è in gradi Celsius
+- exp è e numero di Eulero, pari a 2,718281828...
+</code></pre></div>
+<ul>
+<li>Valida nell'intervallo di Temperatura di 0°C a +60°C</li>
+</ul>
+<h4 id="rapporto-di-umidita-humidity_ratio_saturation-humidity_ratio_from_t_rh"><strong>Rapporto di Umidità</strong> (<code>humidity_ratio_saturation</code>, <code>humidity_ratio_from_t_rh</code>)<a class="headerlink" href="#rapporto-di-umidita-humidity_ratio_saturation-humidity_ratio_from_t_rh" title="Permanent link">&para;</a></h4>
+<ul>
+<li>
+<p><strong>W</strong> = kg di vapore acqueo per kg di aria secca</p>
+</li>
+<li>
+<p>Il rapporto di umidità (o umidità specifica, <span class="arithmatex">\(x\)</span>) alla saturazione (100% UR), cioè al punto di rugiada,  si calcola determinando la quantità massima di vapore acqueo che un kg di aria secca può contenere a una data temperatura e pressione. Si ottiene dalla formula, W_sat = 0.622 * (p_ws / (p - p_ws)). Dove:</p>
+<ul>
+<li><code>p_ws</code> Pressione di vapore saturo, è funzione della temperatura f(T), più è caldo maggiore l'acqua che può contenere</li>
+<li><code>p</code> pressione atmosferica</li>
+</ul>
+</li>
+<li>Con umidità relativa RH: <code>W = RH * W_sat</code></li>
+</ul>
+<h4 id="entalpia-dellaria-umida-moist_air_enthalpy_jpkg"><strong>Entalpia dell'Aria Umida</strong> (<code>moist_air_enthalpy_jpkg</code>)<a class="headerlink" href="#entalpia-dellaria-umida-moist_air_enthalpy_jpkg" title="Permanent link">&para;</a></h4>
+<p>L'entalpia specifica (<span class="arithmatex">\(h\)</span>) dell'aria umida, riferita a 1 kg di aria secca, si calcola come somma dell'entalpia dell'aria secca e di quella del vapor d'acqua contenuto, espressa in kJ/kg<span class="arithmatex">\({}_{as}\)</span>
+Formula HVAC standard: </p>
+<p><strong><code>h = cp_air*T + W*(L_v + cp_vap*T)</code></strong> </p>
+<p>dove:</p>
+<ul>
+<li><code>cp_air</code> = 1005 J/(kg·K) - calore specifico aria secca</li>
+<li><code>cp_vap</code> = 1860 J/(kg·K) - calore specifico vapore</li>
+<li><code>L_v</code> = 2501000 J/kg - calore latente di vaporizzazione</li>
+<li><code>T</code> = Temperatura dell'aria</li>
+</ul>
+<h4 id="densita-dellaria-umida-air_density_kgm3"><strong>Densità dell'Aria Umida</strong> (<code>air_density_kgm3</code>)<a class="headerlink" href="#densita-dellaria-umida-air_density_kgm3" title="Permanent link">&para;</a></h4>
+<p>Calcolo della densità dell'aria umida, tenendo conto della pressione, temperatura, contenuto di vapore d'acqueo.
+Formula HVAC standard: </p>
+<p><strong><code>ρ = p / (R_da * T_k * (1 + 1.6078*W))</code></strong> </p>
+<p>dove:</p>
+<ul>
+<li><code>ρ</code>: densità dell'aria umida in kg/m³</li>
+<li><code>p</code>: pressione atmosferica in Pa</li>
+<li><code>R_da</code>: costante specifica dell'aria secca (287.058 J/(kg·K))</li>
+<li><code>T_k</code>: temperatura in Kelvin (T + 273.15)</li>
+<li><code>W</code>: rapporto di umidità (kg di vapore per kg di aria secca)</li>
+</ul>
+<h4 id="temperatura-di-rugiada-dewpoint_from_w"><strong>Temperatura di Rugiada</strong> (<code>dewpoint_from_w</code>)<a class="headerlink" href="#temperatura-di-rugiada-dewpoint_from_w" title="Permanent link">&para;</a></h4>
+<p>Calcolo della temperatura alla quale l'aria diventa satura dato un certo contenuto di umidità
+Formula HVAC standard: </p>
+<p><strong><code>T_d = (b * α(T,RH) )/a - α(T,RH)</code></strong> </p>
+<p>dove:</p>
+<ul>
+<li><code>a</code> e <code>b</code> sono costanti dell'equazione di Tetens, a = 17.62, b = 243.04</li>
+<li><code>α(T,RH)</code> è la funzione di saturazione dell'acqua = ln(RH/100) + (a*T)/(b+T)</li>
+<li><code>T</code> è la temperatura dell'aria</li>
+<li><code>RH</code> è l'umidità relativa</li>
+</ul>
+<hr />
+<h2 id="processo-fisico-step-by-step">Processo Fisico Step-by-Step<a class="headerlink" href="#processo-fisico-step-by-step" title="Permanent link">&para;</a></h2>
+<h3 id="step-1-condizioni-al-contorno-boundary-conditions"><strong>STEP 1: Condizioni al Contorno (Boundary Conditions)</strong><a class="headerlink" href="#step-1-condizioni-al-contorno-boundary-conditions" title="Permanent link">&para;</a></h3>
+<p>Lo script acquisisce le condizioni dell'aria in tre punti chiave:</p>
+<ol>
+<li>
+<p><strong>ODA (Outdoor Air)</strong>: Aria esterna</p>
+<ul>
+<li>Temperatura e umidità relativa dall'ambiente esterno</li>
+<li>Calcolo di W (rapporto di umidità), h (entalpia), ρ (densità)</li>
+</ul>
+</li>
+<li>
+<p><strong>ETA (Extract Air)</strong>: Aria estratta dall'ambiente</p>
+</li>
+<li>
+<p>Aria prelevata dall'ambiente condizionato</p>
+</li>
+<li>
+<p>Usata per il recupero di calore</p>
+</li>
+<li>
+<p><strong>SUP (Supply Air)</strong>: Aria di mandata misurata</p>
+</li>
+<li>
+<p>Condizioni target dell'aria immessa in ambiente</p>
+</li>
+</ol>
+<h3 id="step-2-calcolo-delle-portate-volumetriche"><strong>STEP 2: Calcolo delle Portate Volumetriche</strong><a class="headerlink" href="#step-2-calcolo-delle-portate-volumetriche" title="Permanent link">&para;</a></h3>
+<p>Il sistema gestisce tre flussi d'aria:</p>
+<ul>
+<li><strong>Q_sup</strong>: Portata di mandata (m³/h → m³/s)</li>
+<li><strong>Q_eta</strong>: Portata di estrazione</li>
+<li><strong>Q_ric</strong>: Portata di ricircolo (aria ambiente riutilizzata)</li>
+<li><strong>Q_oda</strong>: Portata di aria esterna = Q_sup - Q_ric</li>
+</ul>
+<p><strong>Vincolo fisico</strong>: Q_ric non può superare Q_sup</p>
+<h3 id="step-3-calcolo-potenze-ventilatori"><strong>STEP 3: Calcolo Potenze Ventilatori</strong><a class="headerlink" href="#step-3-calcolo-potenze-ventilatori" title="Permanent link">&para;</a></h3>
+<p>I ventilatori aggiungono calore all'aria:</p>
+<div class="highlight"><pre><span></span><code>P_ventilatore = (Q * ΔP) / η_ventilatore
+</code></pre></div>
+<p>Dove:</p>
+<ul>
+<li><strong>Q</strong> = portata volumetrica</li>
+<li><strong>ΔP</strong> = prevalenza (Pa)</li>
+<li><strong>η</strong> = efficienza del ventilatore</li>
+</ul>
+<p><strong>Effetto sul processo</strong>:</p>
+<ul>
+<li>Parte di questa potenza si trasforma in calore (impostabile con <code>fan_heat_frac</code>)</li>
+<li>Aumenta la temperatura dell'aria</li>
+</ul>
+<h3 id="step-4-recuperatore-di-calore-heat-recovery"><strong>STEP 4: Recuperatore di Calore (Heat Recovery)</strong><a class="headerlink" href="#step-4-recuperatore-di-calore-heat-recovery" title="Permanent link">&para;</a></h3>
+<p><strong>Principio fisico</strong>: Scambio di calore tra aria estratta (calda/fredda) e aria esterna</p>
+<p><div class="highlight"><pre><span></span><code>T_rec = T_oda + η_rec * (Q_eta/Q_sup) * (T_eta - T_eha)
+</code></pre></div>
+dove:</p>
+<ul>
+<li><strong>T_oda</strong>: temperatura aria esterna (Outdoor Air) che entra nel recuperatore [°C]</li>
+<li><strong>T_eta</strong>: temperatura aria estratta dall’ambiente (Extract Air) che entra nel recuperatore lato espulsione [°C]</li>
+<li><strong>T_eha</strong>: temperatura aria espulsa (Exhaust Air) che esce dal recuperatore verso l’esterno [°C]</li>
+<li><strong>η_rec</strong>: efficienza recupero</li>
+<li><strong>Q_eta</strong>: portata di estrazione</li>
+<li><strong>Q_sup</strong>: portata di mandata</li>
+</ul>
+<div class="highlight"><pre><span></span><code>                 ┌──────────────────────────────┐
+ Aria esterna    │                              │    Aria espulsa
+ ODA (T_oda) ---&gt;│   RECUPERATORE (HX)          │---&gt; EHA (T_eha)
+                 │   |||||| (scambio)           │
+ Aria estratta   │                              │    Aria di mandata
+ ETA (T_eta) ---&gt;│                              │---&gt; SUP (T_sup)
+                 └──────────────────────────────┘
+</code></pre></div>
+<p><strong>Efficienza recupero</strong> (<code>η_rec</code>):</p>
+<ul>
+<li>Calcolata dalla differenza: <code>η = (T_eta - T_eha) / (T_eta - T_oda)</code></li>
+<li>Limitata tra <code>eta_rec_min</code> e <code>eta_rec_max</code></li>
+<li>W_rec = W_oda (nessuno scambio di umidità, solo sensibile)</li>
+</ul>
+<p><strong>Nota</strong>: Se il ventilatore di estrazione scalda prima del recuperatore (<code>eta_fan_heats_before_recuperator=True</code>), la temperatura T_eta è aumentata prima dello scambio.</p>
+<h3 id="step-5-miscelazione-aria-esterna-ricircolo-mixing"><strong>STEP 5: Miscelazione Aria Esterna + Ricircolo (Mixing)</strong><a class="headerlink" href="#step-5-miscelazione-aria-esterna-ricircolo-mixing" title="Permanent link">&para;</a></h3>
+<p><strong>Base di calcolo</strong>: Portate massiche di aria secca (kg_da/s)</p>
+<div class="highlight"><pre><span></span><code>mdot_da_oda = (ρ_rec * Q_oda) / (1 + W_rec)
+mdot_da_ric = (ρ_eta * Q_ric) / (1 + W_eta)
+</code></pre></div>
+<p>dove:</p>
+<ul>
+<li><strong>Q_oda</strong> è la portata di aria esterna [m³/s]</li>
+<li><strong>Q_ric</strong> è la portata di aria di ricircolo [m³/s]</li>
+<li><strong>ρ_rec</strong> è la densità dell'aria recupero [kg/m³]</li>
+<li><strong>ρ_eta</strong> è la densità dell'aria estratta [kg/m³]</li>
+<li><strong>W_rec</strong> è l'umidità specifica dell'aria recupero [kg/kg] dove W = mv/md_da in kg_vapore/kg_aria_secca</li>
+<li><strong>W_eta</strong> è l'umidità specifica dell'aria estratta [kg/kg] dove W = mv/md_da in kg_vapore/kg_aria_secca</li>
+</ul>
+<p>Fisicamente:</p>
+<ul>
+<li><code>ρ_rec * Q_oda</code> o <code>ρ_eta * Q_ric</code>: danno kg/s di aria umida (aria secca + vapore) dell'aria esterna e di quella di ricircolo.</li>
+<li><code>1+W_rec</code> o <code>1+W_eta</code>: “toglie” la parte di vapore e ti lascia kg_da/s, tipicamente è ~0.005–0.020,</li>
+</ul>
+<p>Unità di misura:</p>
+<ul>
+<li><strong>ρ</strong> [kg/m³]</li>
+<li><strong>Q</strong> [m³/s]</li>
+<li><strong>ρQ</strong> → [kg/s]</li>
+<li><strong>W</strong> è adimensionale (kg/kg)</li>
+<li><strong>ρQ/​(1+W)</strong> [kg/s] ma riferiti a kg_da/s (aria secca)</li>
+</ul>
+<p><strong>Bilanci energetico e di massa</strong>:</p>
+<ul>
+<li>Bilancio energetico (entalpia)</li>
+</ul>
+<p><div class="highlight"><pre><span></span><code>h_mix = (mdot_da_oda * h_rec + mdot_da_ric * h_eta) / mdot_da_mix
+</code></pre></div>
+COnservazione dell'energia(in forma di entalpia h=entapia), senza scambi di calore verso l'esterno nel punto di miscela (adiabatica) e senza lavoro. Sotto forma di bilancio diventerebbe: </p>
+<p><strong><code>h_mix*mdot_da_mix = mdot_da_oda * h_rec + mdot_da_ric * h_eta</code></strong></p>
+<p>quindi: </p>
+<p><code>h_mix</code> è una media pesata, se entra più aria esterna, h_mix si avvicina a h_rec, se entra più aria di ricircolo, h_mix si avvicina a h_eta.</p>
+<ul>
+<li>Bilancio di massa del vapore</li>
+</ul>
+<div class="highlight"><pre><span></span><code>W_mix = (mdot_da_oda * W_rec + mdot_da_ric * W_eta) / mdot_da_mix
+</code></pre></div>
+<p>che può essere visto come:</p>
+<p><code>mdot_da_mix*W_mix = mdot_da_oda * W_rec + mdot_da_ric * W_eta</code></p>
+<p>Anche qui è una media pesata: più ricircolo (di solito più umido dell’esterno in inverno), più <code>W_mix</code> si avvicina a <code>W_eta</code>.</p>
+<hr />
+<p>Poi si ricava T_mix invertendo l'equazione dell'entalpia:</p>
+<p><code>T_mix = h_mix - (2501 * W_mix)/(1.006+1.86 W_mix)</code></p>
+<div class="admonition note">
+<p class="admonition-title">Coerenza delle unità</p>
+<ul>
+<li>Se <code>h</code> è in <code>J/kg_da</code> invece che in <code>kJ/kg_da</code>, bisogna usare <code>2501000</code> al posto di <code>2501</code> e adeguare i coefficienti (oppure convertire <code>h</code> in <code>kJ/kg_da</code> dividendo per 1000).</li>
+<li><code>W</code> deve essere in <code>kg/kg</code> (es. <code>0.008</code>), non in <code>g/kg</code> (es. <code>8 g/kg</code>).</li>
+</ul>
+</div>
+<h3 id="step-6-rilevamento-modalita-operativa"><strong>STEP 6: Rilevamento Modalità Operativa</strong><a class="headerlink" href="#step-6-rilevamento-modalita-operativa" title="Permanent link">&para;</a></h3>
+<p>Lo script determina automaticamente se serve:</p>
+<ul>
+<li><strong>Raffreddamento</strong>: <code>T_sup &lt; T_mix - ΔT_cool</code> OPPURE <code>W_sup &lt; W_mix - ΔW</code></li>
+<li><strong>Riscaldamento</strong>: <code>T_sup &gt; T_mix + ΔT_heat</code></li>
+<li><strong>Deumidificazione</strong>: <code>W_sup &lt; W_mix - ΔW_dehum</code></li>
+</ul>
+<h3 id="step-7-batteria-pre-heatingcooling-coil"><strong>STEP 7: Batteria PRE (Heating/Cooling Coil)</strong><a class="headerlink" href="#step-7-batteria-pre-heatingcooling-coil" title="Permanent link">&para;</a></h3>
+<h4 id="modalita-raffreddamento"><strong>Modalità Raffreddamento</strong><a class="headerlink" href="#modalita-raffreddamento" title="Permanent link">&para;</a></h4>
+<p><strong>Punto di rugiada (ADP) - Apparatus Dew point</strong>: </p>
+<p>Calcolo dell temperatura effettiva della superficie della batteria di raffreddamento, che rappresenta la temperatura alla quale l'aria viene raffreddata e deumidificata</p>
+<ul>
+<li>
+<p><strong>CASO 1</strong>: <strong>Se T_sat è fornita</strong>: <code>T_adp = min(T_sat, T_mix - 0.1)</code>, dove:</p>
+</li>
+<li>
+<p><strong><code>T_sat</code></strong> è la temperatura di saturazione della superficie della batteria</p>
+</li>
+<li><strong><code>T_mix</code></strong> è la temperatura della miscela aria esterna + aria di ricircolo</li>
+<li>
+<p><strong><code>0.1</code></strong> è un margine di sicurezza per evitare condensa eccessiva</p>
+<p>Praticamente, la formula fa due cose:</p>
+<p>1) Impone un tetto massimo all’ADP: <strong><code>T_adp &lt;= T_sat</code></strong>
+    Quindi l’ADP non può essere “più caldo” della temperatura di saturazione che ti è stata data.</p>
+<p>2) Evita un caso degenerato quando <strong><code>T_sat ≈ T_mix</code></strong>: 
+    <strong><code>T_adp &lt;= T_mix - 0.1</code></strong></p>
+<div class="highlight"><pre><span></span><code>il −0.1°C è un epsilon numerico per garantire che l’ADP risulti leggermente più bassa della temperatura di ingresso. Serve a:
+
+a) evitare divisioni per zero / slope infinita in calcoli tipo bypass factor,
+b) evitare che il modello concluda “nessuno scambio” per errori di arrotondamento,
+c) mantenere coerente la fisica: una batteria che raffredda deve avere `T_adp &lt; T_in`
+</code></pre></div>
+<p>Interpretazione pratica: se <code>T_sat</code> è molto bassa, comanda lei; se <code>T_sat</code> è uguale o superiore a <code>T_mix</code>, si forza comunque <code>T_adp</code> appena sotto <code>T_mix</code>.</p>
+</li>
+<li>
+<p><strong>CASO 2</strong>: se <code>T_sat</code> non è fornita: <em>punto di rugiada della miscela</em></p>
+<p>In questo caso si assume:</p>
+<p><strong><code>T_adp = T_dp_mix</code></strong></p>
+<p>dove:
+- <strong><code>T_dp_mix</code></strong> è la temperatura di rugiada della miscela aria esterna + aria di ricircolo</p>
+<p>Fisicamente, <code>T_adp</code> è la temperatura alla quale la miscela inizierebbe a condensare se raffreddata a pressione costante.
+È una stima conservativa (spesso usata come fallback) perché:
+- se la batteria scende sotto il dew point della miscela, inizia deumidificazione;
+- se la batteria resta sopra il dew point, il raffreddamento rimane “a secco”.</p>
+</li>
+</ul>
+<p><strong>Bypass Factor (BF)</strong>:</p>
+<ul>
+<li>Frazione di aria che non raggiunge la superficie fredda e quindi mantiene una parte dello stato iniziale.</li>
+<li>In forma compatta: <code>BF = (T_out - T_adp) / (T_in - T_adp)</code> e analogamente su <code>W</code>.</li>
+<li>
+<p>Limiti fisici:</p>
+</li>
+<li>
+<p><code>BF = 0</code>: batteria ideale (aria in uscita uguale al punto ADP).</p>
+</li>
+<li>
+<p><code>BF = 1</code>: nessun trattamento (aria in uscita uguale all’ingresso).</p>
+</li>
+<li>
+<p>Valori tipici HVAC: <code>0.05 - 0.25</code>, con <code>0.15</code> spesso usato come default preliminare.</p>
+</li>
+</ul>
+<p><strong>Calcolo stato uscita in raffreddamento/deumidificazione</strong>:
+<div class="highlight"><pre><span></span><code>T_bPre = T_adp + BF * (T_mix - T_adp)
+W_bPre = W_adp + BF * (W_mix - W_adp)
+</code></pre></div>
+dove:</p>
+<ul>
+<li><code>T_mix, W_mix</code>: stato in ingresso batteria PRE.</li>
+<li><code>T_adp, W_adp</code>: stato saturo equivalente della superficie batteria.</li>
+<li><code>T_bPre, W_bPre</code>: stato reale in uscita batteria PRE.</li>
+</ul>
+<p>Interpretazione:</p>
+<ul>
+<li>Se <code>BF</code> diminuisce, l’uscita si avvicina ad ADP (più capacità di raffreddamento/deumidificazione).</li>
+<li>Se <code>BF</code> cresce, l’aria “salta” più superficie e il trattamento si riduce.</li>
+</ul>
+<p><strong>Condensa sulla batteria PRE</strong>:
+<div class="highlight"><pre><span></span><code>mdot_condensa = mdot_da_sup * max(0, W_mix - W_bPre)
+</code></pre></div></p>
+<p>con:</p>
+<ul>
+<li><code>mdot_da_sup</code> in <code>kg_da/s</code></li>
+<li><code>W_mix - W_bPre</code> in <code>kg_vap/kg_da</code></li>
+<li>risultato in <code>kg/s</code> di acqua liquida drenata</li>
+</ul>
+<p>Se <code>W_bPre &gt; W_sat(T_bPre)</code>, il modello forza <code>W_bPre = W_sat(T_bPre)</code> per evitare stati sovrassaturi numericamente non fisici.</p>
+<div class="admonition note">
+<p class="admonition-title">Significato energetico della condensa</p>
+<p>Quando <code>W</code> diminuisce in batteria, oltre al raffreddamento sensibile si ha carico latente: parte della potenza della batteria è usata per condensare vapore.</p>
+</div>
+<h4 id="modalita-riscaldamento"><strong>Modalità Riscaldamento</strong><a class="headerlink" href="#modalita-riscaldamento" title="Permanent link">&para;</a></h4>
+<p>In riscaldamento la batteria PRE aumenta la temperatura mantenendo (idealmente) costante il contenuto di umidità:</p>
+<div class="highlight"><pre><span></span><code>T_bPre = T_mix + η_heat * (T_target - T_mix)
+W_bPre = W_mix
+</code></pre></div>
+<p>dove:</p>
+<ul>
+<li><code>η_heat</code> è l’efficacia della batteria in riscaldamento (<code>pre_heat_effectiveness</code>).</li>
+<li><code>T_target</code> è il riferimento termico imposto dalla logica di controllo.</li>
+</ul>
+<p><strong>Potenza termica batteria PRE</strong>:
+<div class="highlight"><pre><span></span><code>P_bPre = mdot_da_sup * (h_bPre - h_mix) / 1000  [kW]
+</code></pre></div></p>
+<p>con convenzione di segno:</p>
+<ul>
+<li><code>P_bPre &gt; 0</code>: batteria che riscalda.</li>
+<li><code>P_bPre &lt; 0</code>: batteria che raffredda.</li>
+</ul>
+<h3 id="step-8-umidificatore-humidifier"><strong>STEP 8: Umidificatore (Humidifier)</strong><a class="headerlink" href="#step-8-umidificatore-humidifier" title="Permanent link">&para;</a></h3>
+<p>L’umidificatore è attivo solo se il setpoint richiede aumento di umidità:</p>
+<p><code>W_sup &gt; W_bPre + DX_umi_on</code></p>
+<p>dove <code>DX_umi_on</code> evita commutazioni continue ON/OFF dovute a rumore numerico.</p>
+<h4 id="umidificatore-adiabatico-umi_vapfalse"><strong>Umidificatore Adiabatico</strong> (<code>umi_vap=False</code>)<a class="headerlink" href="#umidificatore-adiabatico-umi_vapfalse" title="Permanent link">&para;</a></h4>
+<div class="admonition note">
+<p class="admonition-title"><strong>Principio</strong></p>
+<p>Quando <code>W</code> diminuisce in batteria, oltre al raffreddamento sensibile si ha carico latente: parte della potenza della batteria è usata per condensare vapore.</p>
+</div>
+<p><u>Passi di calcolo:</u></p>
+<ol>
+<li>Si trova il punto saturo a entalpia <code>h_bPre</code>: <code>(T_sat, W_sat)</code> tale che <code>h(T_sat, W_sat) = h_bPre</code>.</li>
+<li>Si applica l’efficienza del dispositivo:</li>
+</ol>
+<div class="highlight"><pre><span></span><code>W_sUmi = W_bPre + η_adiab * (W_sat - W_bPre)
+</code></pre></div>
+<ol>
+<li>Si ricava la nuova temperatura <code>T_sUmi</code> imponendo coerenza entalpica.</li>
+</ol>
+<p><u>Effetti fisici principali:</u></p>
+<ul>
+<li><code>W</code> aumenta (aggiunta di vapore).</li>
+<li><code>T</code> diminuisce (raffreddamento evaporativo).</li>
+<li>Carico termico esterno diretto minimo, ma consumo idrico presente.</li>
+</ul>
+<p><strong>Portata d'acqua evaporata</strong>:
+<div class="highlight"><pre><span></span><code>mdot_evap = mdot_da_sup * (W_sUmi - W_bPre)
+</code></pre></div></p>
+<p>Se il target <code>W_sup</code> è superiore al massimo raggiungibile adiabaticamente (dato <code>η_adiab</code> e condizioni ingresso), il modello limita il risultato e può generare warning (<code>adiabatic_unreachable_W_target_capped</code>).</p>
+<h4 id="umidificatore-a-vapore-umi_vaptrue"><strong>Umidificatore a Vapore</strong> (<code>umi_vap=True</code>)<a class="headerlink" href="#umidificatore-a-vapore-umi_vaptrue" title="Permanent link">&para;</a></h4>
+<div class="admonition note">
+<p class="admonition-title"><strong>Principio</strong></p>
+<p>iniezione diretta di vapore, con controllo tipicamente quasi isotermo.</p>
+</div>
+<div class="highlight"><pre><span></span><code>T_sUmi = T_bPre
+W_sUmi = max(W_bPre, W_sup)
+</code></pre></div>
+<p><strong>Portata di vapore richiesta</strong>:</p>
+<div class="highlight"><pre><span></span><code>mdot_vapore = mdot_da_sup * (W_sUmi - W_bPre) / steam_distribution_eff
+</code></pre></div>
+<p>dove:
+- <code>steam_distribution_eff</code> (&lt;1) considera perdite di distribuzione e inefficienze di assorbimento.</p>
+<p>Effetti pratici:</p>
+<ul>
+<li>Incremento rapido di <code>W</code>.</li>
+<li>Temperatura quasi costante (o leggermente variabile secondo implementazione dettagliata).</li>
+<li>Aumento del consumo elettrico/termico associato alla produzione del vapore.</li>
+</ul>
+<h3 id="step-9-batteria-post-post-heatingpost-cooling"><strong>STEP 9: Batteria POST (Post-Heating/Post-Cooling)</strong><a class="headerlink" href="#step-9-batteria-post-post-heatingpost-cooling" title="Permanent link">&para;</a></h3>
+<p>La batteria POST è opzionale (<code>enable_b_post=True</code>) e serve per rifinire il setpoint finale dopo eventuale umidificazione.</p>
+<p>Motivi tipici d’uso:</p>
+<ul>
+<li>In inverno: dopo umidificazione adiabatica la temperatura scende troppo, quindi si post-riscalda.</li>
+<li>In estate: si rifinisce la temperatura di mandata quando il solo PRE non centra il target.</li>
+</ul>
+<p><strong>Potenza batteria POST</strong>:</p>
+<div class="highlight"><pre><span></span><code>P_bPost = mdot_da_sup * (h_sup - h_sUmi) / 1000  [kW]
+</code></pre></div>
+<p>con:</p>
+<ul>
+<li><code>h_sUmi</code>: entalpia in uscita umidificatore.</li>
+<li><code>h_sup</code>: entalpia obiettivo di mandata.</li>
+</ul>
+<p>Se <code>W_sup &lt; W_sUmi</code>, il tratto POST comporta deumidificazione e quindi condensa addizionale.</p>
+<h3 id="step-10-compensazione-calore-ventilatore-mandata"><strong>STEP 10: Compensazione Calore Ventilatore Mandata</strong><a class="headerlink" href="#step-10-compensazione-calore-ventilatore-mandata" title="Permanent link">&para;</a></h3>
+<p>In alcune UTA il sensore SUP è fisicamente posizionato <strong>dopo</strong> il ventilatore di mandata.<br />
+In quel caso la misura include anche il calore dissipato dal ventilatore nell’aria.</p>
+<p>Se <code>sup_sensor_after_fan=True</code>:</p>
+<div class="highlight"><pre><span></span><code>dh_fan_sup = (fan_heat_frac_sup * P_vent_sup) / mdot_da_sup
+h_sup_coil = h_sup_meas - dh_fan_sup
+</code></pre></div>
+<p>Interpretazione:</p>
+<ul>
+<li><code>h_sup_meas</code>: ciò che legge il sensore reale.</li>
+<li><code>h_sup_coil</code>: entalpia effettiva in uscita batterie, depurata dal contributo ventilatore.</li>
+</ul>
+<p>Questa correzione evita di sovrastimare la potenza termica delle batterie.</p>
+<h3 id="step-11-potenza-ceduta-allambiente"><strong>STEP 11: Potenza Ceduta all'Ambiente</strong><a class="headerlink" href="#step-11-potenza-ceduta-allambiente" title="Permanent link">&para;</a></h3>
+<p>La potenza effettivamente trasferita al locale (tramite mandata rispetto all’aria estratta) è:</p>
+<div class="highlight"><pre><span></span><code>P_amb = mdot_da_sup * (h_sup_meas - h_eta) / 1000  [kW]
+</code></pre></div>
+<p>Segno fisico:</p>
+<ul>
+<li><code>P_amb &gt; 0</code>: l’UTA fornisce calore all’ambiente (effetto riscaldante).</li>
+<li><code>P_amb &lt; 0</code>: l’UTA sottrae calore all’ambiente (effetto raffrescante).</li>
+</ul>
+<p>In termini qualitativi <code>P_amb</code> incorpora componente:
+- sensibile (variazione di temperatura),
+- latente (variazione di umidità).</p>
+<h3 id="step-12-consumi-elettrici"><strong>STEP 12: Consumi Elettrici</strong><a class="headerlink" href="#step-12-consumi-elettrici" title="Permanent link">&para;</a></h3>
+<p>Il fabbisogno elettrico totale del sistema è:</p>
+<div class="highlight"><pre><span></span><code>P_el_totale = P_vent_sup + P_vent_eta + P_umidificatore
+</code></pre></div>
+<p>dove:</p>
+<ul>
+<li><code>P_vent_sup</code>, <code>P_vent_eta</code>: assorbimenti dei due ventilatori.</li>
+<li><code>P_umidificatore</code>: contributo elettrico diretto (tipicamente rilevante nel caso a vapore).</li>
+</ul>
+<p>Per passare da potenza a energia su un intervallo discreto:</p>
+<div class="highlight"><pre><span></span><code>E_kWh = Σ (P_el_i [kW] * Δt_i [h])
+</code></pre></div>
+<h3 id="step-13-verifiche-termodinamiche"><strong>STEP 13: Verifiche Termodinamiche</strong><a class="headerlink" href="#step-13-verifiche-termodinamiche" title="Permanent link">&para;</a></h3>
+<p>Il modello esegue controlli di coerenza fisica su ogni stato chiave (<code>oda</code>, <code>eta</code>, <code>rec</code>, <code>mix</code>, <code>bPre</code>, <code>sUmi</code>, <code>sup</code>).</p>
+<p><u>Esempio</u>:</p>
+<div class="highlight"><pre><span></span><code><span class="n">W_sat</span> <span class="o">=</span> <span class="n">humidity_ratio_saturation</span><span class="p">(</span><span class="n">T</span><span class="p">,</span> <span class="n">p</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">W</span> <span class="o">&gt;</span> <span class="n">W_sat</span> <span class="o">+</span> <span class="n">tolleranza</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Aria sovrassatura!&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p><u>Controlli tipici</u>:</p>
+<ul>
+<li>saturazione (<code>W &lt;= W_sat + tolleranza</code>);</li>
+<li>limiti parametrici (<code>0 &lt;= RH &lt;= 100</code>);</li>
+<li>vincoli di portata (<code>Q_ric &lt;= Q_sup</code>);</li>
+<li>clamp di efficienze e grandezze non fisiche.</li>
+</ul>
+<p><strong>Obiettivo</strong>: impedire risultati numericamente validi ma fisicamente implausibili.</p>
+<hr />
+<h2 id="output-del-modello"><strong>Output del Modello</strong><a class="headerlink" href="#output-del-modello" title="Permanent link">&para;</a></h2>
+<h3 id="grandezze-principali"><strong>Grandezze Principali</strong><a class="headerlink" href="#grandezze-principali" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Significato fisico</th>
+<th>Unità</th>
+<th>Convenzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Q_ric_out</code></td>
+<td>Portata di ricircolo effettiva usata nei bilanci</td>
+<td>m³/h</td>
+<td>Clampata se oltre i limiti</td>
+</tr>
+<tr>
+<td><code>P_bPre</code></td>
+<td>Potenza termica batteria PRE</td>
+<td>kW</td>
+<td>+ riscalda, - raffredda</td>
+</tr>
+<tr>
+<td><code>P_bPost</code></td>
+<td>Potenza termica batteria POST</td>
+<td>kW</td>
+<td>+ riscalda, - raffredda</td>
+</tr>
+<tr>
+<td><code>eta_rec</code></td>
+<td>Efficienza recuperatore applicata</td>
+<td>-</td>
+<td>Limitata tra min/max</td>
+</tr>
+<tr>
+<td><code>P_el</code></td>
+<td>Potenza elettrica totale assorbita</td>
+<td>W</td>
+<td>Somma utenze elettriche</td>
+</tr>
+<tr>
+<td><code>P_rec</code></td>
+<td>Potenza recuperata dal recuperatore</td>
+<td>kW</td>
+<td>Beneficio energetico lato trattamento</td>
+</tr>
+<tr>
+<td><code>P_amb</code></td>
+<td>Potenza netta scambiata con il locale</td>
+<td>kW</td>
+<td>+ riscaldamento, - raffrescamento</td>
+</tr>
+<tr>
+<td><code>mdot_cond</code></td>
+<td>Portata di condensa complessiva</td>
+<td>kg/s</td>
+<td>Solo quando c’è deumidificazione</td>
+</tr>
+</tbody>
+</table>
+<h3 id="dictionary-debug"><strong>Dictionary <code>debug</code></strong><a class="headerlink" href="#dictionary-debug" title="Permanent link">&para;</a></h3>
+<p>Il campo <code>debug</code> è la traccia completa del calcolo interno.<br />
+Tipicamente include:</p>
+<ul>
+<li>Stati termodinamici per ogni nodo processo:</li>
+<li>temperatura <code>T</code>,</li>
+<li>umidità specifica <code>W</code>,</li>
+<li>entalpia <code>h</code>,</li>
+<li>densità <code>ρ</code>.</li>
+<li>Portate volumetriche e massiche.</li>
+<li>Delta di entalpia su ogni componente.</li>
+<li>Variabili decisionali di controllo (modalità attiva, clamp applicati, soglie superate).</li>
+</ul>
+<p>Uso consigliato:
+1. Diagnostica di mismatch tra misura impianto e modello.
+2. Tracciamento punti per diagrammi psicrometrici.
+3. Audit energetico componente per componente.</p>
+<h3 id="lista-warnings"><strong>Lista <code>warnings</code></strong><a class="headerlink" href="#lista-warnings" title="Permanent link">&para;</a></h3>
+<p>I warning sono avvisi non bloccanti che segnalano condizioni limite o correzioni automatiche:</p>
+<table>
+<thead>
+<tr>
+<th>Warning</th>
+<th>Quando appare</th>
+<th>Impatto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>eta_rec_clamped</code></td>
+<td>Efficienza recuperatore fuori range ammesso</td>
+<td>Si usa valore limitato</td>
+</tr>
+<tr>
+<td><code>Q_ric_exceeds_Q_sup_clamped</code></td>
+<td>Ricircolo richiesto superiore alla mandata</td>
+<td>Bilanci corretti con <code>Q_ric</code> ridotto</td>
+</tr>
+<tr>
+<td><code>precoil_supersaturation_clamped</code></td>
+<td>Uscita batteria PRE sovrassatura</td>
+<td><code>W</code> forzata a saturazione</td>
+</tr>
+<tr>
+<td><code>adiabatic_unreachable_W_target_capped</code></td>
+<td>Target umidità non raggiungibile in adiabatico</td>
+<td>Setpoint umidità parzialmente soddisfatto</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="visualizzazione-diagramma-psicrometrico"><strong>Visualizzazione: Diagramma Psicrometrico</strong><a class="headerlink" href="#visualizzazione-diagramma-psicrometrico" title="Permanent link">&para;</a></h2>
+<h3 id="cosa-rappresenta"><strong>Cosa Rappresenta</strong><a class="headerlink" href="#cosa-rappresenta" title="Permanent link">&para;</a></h3>
+<p>Il diagramma psicrometrico fornisce una lettura immediata dei processi aria-umida:</p>
+<ul>
+<li><strong>Asse X</strong>: Temperatura di bulbo secco <code>T</code> [°C]</li>
+<li><strong>Asse Y</strong>: Rapporto di umidità <code>W</code> [kg_vap/kg_da]</li>
+<li><strong>Curve RH</strong>: umidità relativa costante (10-100%)</li>
+<li><strong>Curva di saturazione</strong>: limite fisico superiore per <code>W</code> a una certa temperatura</li>
+</ul>
+<h3 id="generazione-matplotlib-plot_psychrometric_process"><strong>Generazione Matplotlib</strong> (<code>plot_psychrometric_process</code>)<a class="headerlink" href="#generazione-matplotlib-plot_psychrometric_process" title="Permanent link">&para;</a></h3>
+<p>Workflow tipico:</p>
+<ol>
+<li>Calcolo curva di saturazione nell’intervallo termico scelto.</li>
+<li>Tracciamento delle isolinee di RH (10-90%).</li>
+<li>Sovrapposizione della traiettoria di processo:
+   <code>ODA → REC → MIX → PRE → UMI → SUP</code>.</li>
+<li>Etichettatura dei punti e aggiunta frecce direzionali.</li>
+<li>Export immagine PNG per report statici.</li>
+</ol>
+<h3 id="generazione-echarts-plot_psychrometric_process_echarts"><strong>Generazione ECharts</strong> (<code>plot_psychrometric_process_echarts</code>)<a class="headerlink" href="#generazione-echarts-plot_psychrometric_process_echarts" title="Permanent link">&para;</a></h3>
+<p>Versione interattiva HTML adatta a debug operativo e condivisione:</p>
+<ul>
+<li>zoom e pan;</li>
+<li>tooltip numerici su ogni stato;</li>
+<li>layer selezionabili via legenda;</li>
+<li>output standalone distribuibile in browser.</li>
+</ul>
+<h3 id="lettura-fisica-dei-segmenti"><strong>Lettura fisica dei segmenti</strong><a class="headerlink" href="#lettura-fisica-dei-segmenti" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Segmento</th>
+<th>Significato principale</th>
+<th>Aspetto atteso sul grafico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ODA → REC</td>
+<td>Recupero sensibile</td>
+<td>Quasi orizzontale (<code>W</code> circa costante)</td>
+</tr>
+<tr>
+<td>REC → MIX</td>
+<td>Miscelazione con ricircolo</td>
+<td>Punto intermedio tra i due stati miscelati</td>
+</tr>
+<tr>
+<td>MIX → PRE</td>
+<td>Azione batteria PRE</td>
+<td>A sinistra (raffreddamento) o destra (riscaldamento)</td>
+</tr>
+<tr>
+<td>PRE → UMI</td>
+<td>Umidificazione</td>
+<td>Adiabatico: su e a sinistra; vapore: su quasi verticale</td>
+</tr>
+<tr>
+<td>UMI → SUP</td>
+<td>Rifinitura batteria POST</td>
+<td>Correzione finale verso setpoint</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="esempio-pratico"><strong>Esempio Pratico</strong><a class="headerlink" href="#esempio-pratico" title="Permanent link">&para;</a></h2>
+<h3 id="scenario-giornata-estiva-con-raffreddamento"><strong>Scenario: Giornata Estiva con Raffreddamento</strong><a class="headerlink" href="#scenario-giornata-estiva-con-raffreddamento" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="n">inputs</span> <span class="o">=</span> <span class="n">AHUInputs</span><span class="p">(</span>
+    <span class="n">ON_OFF</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>           <span class="c1"># Accensione/SPegnimento UTA</span>
+    <span class="n">T_oda_input</span><span class="o">=</span><span class="mf">30.0</span><span class="p">,</span>      <span class="c1"># Temperatua Aria esterna (°C)</span>
+    <span class="n">RH_oda_input</span><span class="o">=</span><span class="mf">55.0</span><span class="p">,</span>     <span class="c1"># Umidità relativia Aria esterna (%)</span>
+    <span class="n">T_eta_input</span><span class="o">=</span><span class="mf">25.0</span><span class="p">,</span>      <span class="c1"># Temperatura Aria ambiente estratta (°C)</span>
+    <span class="n">RH_eta_input</span><span class="o">=</span><span class="mf">50.0</span><span class="p">,</span>     <span class="c1"># Umidità relativa ambiente (%)</span>
+    <span class="n">T_eha_input</span><span class="o">=</span><span class="mf">25.0</span><span class="p">,</span>      <span class="c1"># Temperatura aria Espulsione lato recuperatore (°C)</span>
+    <span class="n">T_sat_input</span><span class="o">=</span><span class="mf">12.0</span><span class="p">,</span>      <span class="c1"># ADP/temperatura superficie fredda (°C)</span>
+    <span class="n">T_sup_input</span><span class="o">=</span><span class="mf">16.0</span><span class="p">,</span>      <span class="c1"># Temperatura aria di mandata (dopo recupratore) (°C)</span>
+    <span class="n">RH_sup_input</span><span class="o">=</span><span class="mf">80.0</span><span class="p">,</span>     <span class="c1"># Umidità relativa aria di mandata (dopo recupratore) (%)</span>
+    <span class="n">Q_sup_input</span><span class="o">=</span><span class="mf">10000.0</span><span class="p">,</span>   <span class="c1"># Portata volumetrica aria di mandata [m³/h]</span>
+    <span class="n">Q_eta_input</span><span class="o">=</span><span class="mf">10000.0</span><span class="p">,</span>   <span class="c1"># Portata volumetrica aria di ripresa [m³/h]</span>
+    <span class="n">sig_ric_input</span><span class="o">=</span><span class="mf">3.0</span><span class="p">,</span>     <span class="c1"># Controllo ricircolo [0-10] - eg. 3 poco ricircolo</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>Cosa indicano gli input ? </p>
+<p>1) <strong><code>ON_OFF (bool)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Stato dell&#39;UTA: True = accesa, False = spenta
+- Quando spenta, tutti i calcoli energetici risultano azzerati
+</code></pre></div>
+<hr />
+<h3 id="condizioni-aria-esterna-oda-outdoor-air">Condizioni Aria Esterna (ODA - Outdoor Air)<a class="headerlink" href="#condizioni-aria-esterna-oda-outdoor-air" title="Permanent link">&para;</a></h3>
+<p>2) <strong><code>T_oda_input (float, °C)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Temperatura aria esterna di rinnovo
+- Nell&#39;esempio: 30°C (estate)
+</code></pre></div>
+<p>3) <strong><code>RH_oda_input (float, %)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Umidità relativa aria esterna
+- Nell&#39;esempio: 55%
+</code></pre></div>
+<hr />
+<h3 id="condizioni-aria-di-ripresaestratta-eta-exhaustreturn-air">Condizioni Aria di Ripresa/Estratta (ETA - Exhaust/Return Air)<a class="headerlink" href="#condizioni-aria-di-ripresaestratta-eta-exhaustreturn-air" title="Permanent link">&para;</a></h3>
+<p>4) <strong><code>T_eta_input (float, °C)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Temperatura dell&#39;aria ripresa dall&#39;ambiente
+- Nell&#39; esempio: 25°C (temperatura ambiente interno)
+</code></pre></div>
+<p>5) <strong><code>RH_eta_input (float, %)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Umidità relativa aria ripresa
+- Nell&#39; esempio: 50%
+</code></pre></div>
+<p>6) <strong><code>T_eha_input (float, °C)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Temperatura aria espulsa dopo il recuperatore di calore (lato ripresa)
+- Serve per calcolare l&#39;efficienza del recuperatore: η = (T_eta - T_eha) / (T_eta - T_oda)
+- Nell&#39; esempio: 25°C (nessun trasferimento termico, recuperatore inefficace)
+</code></pre></div>
+<hr />
+<h3 id="condizioni-aria-di-mandata-sup-supply-air">Condizioni Aria di Mandata (SUP - Supply Air)<a class="headerlink" href="#condizioni-aria-di-mandata-sup-supply-air" title="Permanent link">&para;</a></h3>
+<p>7) <strong><code>T_sup_input (float, °C)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Temperatura misurata dell&#39;aria in mandata all&#39;ambiente
+- Nell&#39; esempio: 16°C (aria raffreddata)
+</code></pre></div>
+<p>8) <strong><code>RH_sup_input (float, %)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Umidità relativa aria di mandata
+- Nell&#39; esempio: 80% (aria umida dopo raffreddamento/deumidificazione)
+</code></pre></div>
+<hr />
+<h3 id="setpoint-di-processo">Setpoint di Processo<a class="headerlink" href="#setpoint-di-processo" title="Permanent link">&para;</a></h3>
+<p>9) <strong><code>T_sat_input (float, °C, opzionale)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Temperatura di saturazione/batteria (ADP - Apparatus Dew Point)
+- Rappresenta la temperatura della superficie fredda della batteria di raffreddamento
+- Nell&#39;esempio: 12°C. Se None, viene calcolata automaticamente dal punto di rugiada
+</code></pre></div>
+<hr />
+<h3 id="portate-daria">Portate d'Aria<a class="headerlink" href="#portate-daria" title="Permanent link">&para;</a></h3>
+<p>10) <strong><code>Q_sup_input (float, m³/h, opzionale)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Portata volumetrica aria di mandata
+- Nell&#39;esempio: 10.000 m³/h
+- Richiesta solo se calc_Q_sup=2 nei parametri
+</code></pre></div>
+<p>11) <strong><code>Q_eta_input (float, m³/h, opzionale)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Portata volumetrica aria di ripresa/estrazione
+- Nell&#39;esempio: 10.000 m³/h
+- Richiesta solo se calc_Q_eta=2 nei parametri
+</code></pre></div>
+<hr />
+<h3 id="ricircolo">Ricircolo<a class="headerlink" href="#ricircolo" title="Permanent link">&para;</a></h3>
+<p>12) <strong><code>sig_ric_input (float, opzionale)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Segnale di controllo ricircolo (valore 0-10)
+- Nell&#39;esempio: 3.0 = basso ricircolo (~30% della portata max)
+- Richiesto solo se calc_Q_ric=2 nei parametri
+- La portata di ricircolo effettiva viene calcolata come:
+
+    `% = (sig_ric - sig_ric_min) / (sig_ric_max - sig_ric_min) × 100`
+    `Q_ric = Q_ric_max × %/100`
+</code></pre></div>
+<p>13) <strong><code>Q_ric_input (float, m³/h, opzionale)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Portata di ricircolo diretta (alternativa a sig_ric_input)
+- Richiesta solo se calc_Q_ric=3 nei parametri
+</code></pre></div>
+<hr />
+<h3 id="potenze-elettriche">Potenze Elettriche<a class="headerlink" href="#potenze-elettriche" title="Permanent link">&para;</a></h3>
+<p>14) <strong><code>P_vent_sup_input (float, W, opzionale)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Potenza elettrica ventilatore mandata
+- Richiesta solo se calc_Pv_sup=3 nei parametri
+</code></pre></div>
+<p>15) <strong><code>P_vent_eta_input (float, W, opzionale)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Potenza elettrica ventilatore ripresa
+- Richiesta solo se calc_Pv_eta=3 nei parametri
+</code></pre></div>
+<p>16) <strong><code>P_umi_input (float, W, opzionale)</code></strong></p>
+<div class="highlight"><pre><span></span><code>- Potenza elettrica umidificatore
+- Richiesta solo se calc_P_umi=3 nei parametri
+</code></pre></div>
+<hr />
+<p>Con i dati di esempio immessi si ha:</p>
+<div class="highlight"><pre><span></span><code>- Aria esterna calda (30°C, 55% RH)
+- Ambiente interno a 25°C
+- Raffreddamento fino a 16°C con deumidificazione (RH sale a 80% per via della temperatura più bassa)
+- Recuperatore praticamente inattivo (T_eha = T_eta)
+- Ricircolo minimo (30% circa)
+</code></pre></div>
+<hr />
+<h3 id="sequenza-fisica-attesa">Sequenza Fisica Attesa<a class="headerlink" href="#sequenza-fisica-attesa" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Ingresso ODA</strong>: aria calda-umida con entalpia elevata.</li>
+<li><strong>Recuperatore</strong>: pretrattamento sensibile, riduzione del carico sulla batteria PRE.</li>
+<li><strong>Mix</strong>: prevale l’aria esterna (ricircolo basso), quindi lo stato resta vicino a REC.</li>
+<li><strong>Batteria PRE</strong>:</li>
+<li>abbassa la temperatura verso ADP;</li>
+<li>riduce <code>W</code> sotto il punto di rugiada;</li>
+<li>genera condensa.</li>
+<li><strong>Umidificatore</strong>: normalmente non attivo in questo scenario.</li>
+<li><strong>Mandata SUP</strong>: aria più fredda e meno umida, coerente con setpoint estivo.</li>
+</ol>
+<p><strong>Ordini di grandezza tipici</strong> (dipendono da parametri e unità):
+- <code>P_bPre</code>: negativo (raffreddamento), spesso decine di kW.
+- <code>mdot_cond</code>: positivo quando <code>W_mix &gt; W_bPre</code>.
+- <code>P_rec</code>: positivo, indica energia recuperata.
+- <code>P_amb</code>: negativo, l’unità sottrae calore al locale.</p>
+<hr />
+<h2 id="configurazione-avanzata"><strong>Configurazione Avanzata</strong><a class="headerlink" href="#configurazione-avanzata" title="Permanent link">&para;</a></h2>
+<h3 id="parametri-chiave-in-ahuparams"><strong>Parametri Chiave in <code>AHUParams</code></strong><a class="headerlink" href="#parametri-chiave-in-ahuparams" title="Permanent link">&para;</a></h3>
+<h4 id="recuperatore"><strong>Recuperatore</strong><a class="headerlink" href="#recuperatore" title="Permanent link">&para;</a></h4>
+<ul>
+<li><code>enable_recuperator</code>: abilita/disabilita completamente lo scambio con recuperatore.</li>
+<li><code>eta_rec_min</code>, <code>eta_rec_max</code>: limiti fisici/operativi usati nei clamp.</li>
+<li><code>eta_fan_heats_before_recuperator</code>: decide se il calore ventilatore estrazione influenza <code>T_eta</code> prima del recupero.</li>
+</ul>
+<h4 id="umidificatore"><strong>Umidificatore</strong><a class="headerlink" href="#umidificatore" title="Permanent link">&para;</a></h4>
+<ul>
+<li><code>enable_umi</code>: abilita la sezione umidificazione.</li>
+<li><code>umi_vap</code>:</li>
+<li><code>True</code>: umidificazione a vapore;</li>
+<li><code>False</code>: umidificazione adiabatica.</li>
+<li><code>adiabat_effectiveness</code>: efficacia reale rispetto al massimo teorico adiabatico.</li>
+<li><code>steam_distribution_eff</code>: rendimento distribuzione/iniezione vapore.</li>
+<li><code>DX_umi_on</code>: banda minima di attivazione umidificatore.</li>
+</ul>
+<h4 id="batterie"><strong>Batterie</strong><a class="headerlink" href="#batterie" title="Permanent link">&para;</a></h4>
+<ul>
+<li><code>enable_b_post</code>: abilita batteria di rifinitura post-umidificatore.</li>
+<li><code>pre_bypass_factor_cool</code>: qualità di scambio in raffreddamento (<code>BF</code>).</li>
+<li><code>pre_heat_effectiveness</code>: efficacia in riscaldamento della PRE.</li>
+<li><code>T_sat_input</code> (se fornita): imposta direttamente il riferimento ADP.</li>
+</ul>
+<h4 id="ventilatori"><strong>Ventilatori</strong><a class="headerlink" href="#ventilatori" title="Permanent link">&para;</a></h4>
+<ul>
+<li><code>calc_Pv_sup</code>, <code>calc_Pv_eta</code>:</li>
+<li>modalità calcolo potenza (fissa, stimata da curva, misurata).</li>
+<li><code>fan_heat_frac_sup</code>, <code>fan_heat_frac_eta</code>: quota potenza ventilatore dissipata in aria.</li>
+<li><code>sup_sensor_after_fan</code>: posizione sensore mandata per correzione entalpica.</li>
+</ul>
+<h4 id="soglie-di-rilevamento-logica"><strong>Soglie di Rilevamento Logica</strong><a class="headerlink" href="#soglie-di-rilevamento-logica" title="Permanent link">&para;</a></h4>
+<ul>
+<li><code>DW_dehum_detect</code>: soglia minima per riconoscere deumidificazione reale.</li>
+<li><code>DT_heat_detect</code>, <code>DT_cool_detect</code>: soglie temperatura per evitare cambi modalità instabili.</li>
+<li>Tolleranze numeriche: utili a prevenire falsi cambi stato in prossimità del setpoint.</li>
+</ul>
+<hr />
+<h2 id="limitazioni-e-assunzioni"><strong>Limitazioni e Assunzioni</strong><a class="headerlink" href="#limitazioni-e-assunzioni" title="Permanent link">&para;</a></h2>
+<h3 id="semplificazioni-fisiche-del-modello"><strong>Semplificazioni Fisiche del Modello</strong><a class="headerlink" href="#semplificazioni-fisiche-del-modello" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Recuperatore solo sensibile</strong>: non è modellato il trasferimento di umidità (niente recuperatore entalpico).</li>
+<li><strong>ByPass Factor costante</strong>: nella realtà varia con portata, geometria batteria e "sporcizia"/accumulo di depositi .</li>
+<li><strong>Perdite di carico disaccoppiate dal termico</strong>: effetto fluidodinamico non ricalcolato dinamicamente sulla resa.</li>
+<li><strong>Condensazione istantanea</strong>: non si modellano accumulo film acqua e trascinamento gocce.</li>
+<li><strong>Miscelazione perfetta</strong>: assunta omogeneità completa, senza stratificazione o corto-circuiti fluidodinamici.</li>
+</ol>
+<h3 id="range-di-validita-consigliato"><strong>Range di Validità Consigliato</strong><a class="headerlink" href="#range-di-validita-consigliato" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Temperatura aria: circa <code>-20°C</code> / <code>+60°C</code>. Per vincoli più estremi utilizzare la formula di Goff-Gratch per il calcolo della pressione di vapore saturo al posto di quella di Tetens</li>
+<li>Pressione vicina a atmosfera standard (<code>~101325 Pa</code>), salvo correzioni dedicate.</li>
+<li>RH in ingresso nel range fisico <code>0-100%</code>.</li>
+</ul>
+<p>Fuori da questi range è consigliata calibrazione specifica (o un modello psicrometrico esteso).</p>
+<h3 id="controlli-di-sicurezza-implementati"><strong>Controlli di Sicurezza Implementati</strong><a class="headerlink" href="#controlli-di-sicurezza-implementati" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Clamp RH e variabili derivate a range fisici ammessi.</li>
+<li>Clamp efficienze recuperatore a limiti configurati.</li>
+<li>Verifica sovrassaturazione con tolleranza (<code>es. 0.0005 kg/kg</code>).</li>
+<li>Vincolo strutturale <code>Q_ric &lt;= Q_sup</code>.</li>
+</ul>
+<hr />
+<h2 id="uso-pratico"><strong>Uso Pratico</strong><a class="headerlink" href="#uso-pratico" title="Permanent link">&para;</a></h2>
+<h3 id="audit-energetico-orariogiornaliero"><strong>Audit Energetico Orario/Giornaliero</strong><a class="headerlink" href="#audit-energetico-orariogiornaliero" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="c1"># Simulare un&#39;intera giornata</span>
+<span class="n">results</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">hour</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">24</span><span class="p">):</span>
+    <span class="n">inputs</span><span class="o">.</span><span class="n">T_oda_input</span> <span class="o">=</span> <span class="n">weather_data</span><span class="p">[</span><span class="n">hour</span><span class="p">][</span><span class="s2">&quot;temp&quot;</span><span class="p">]</span>
+    <span class="n">inputs</span><span class="o">.</span><span class="n">RH_oda_input</span> <span class="o">=</span> <span class="n">weather_data</span><span class="p">[</span><span class="n">hour</span><span class="p">][</span><span class="s2">&quot;rh&quot;</span><span class="p">]</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">inputs</span><span class="p">)</span>
+    <span class="n">results</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">out</span><span class="p">)</span>
+
+<span class="c1"># KPI energetici giornalieri</span>
+<span class="n">total_cooling_kWh</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="o">-</span><span class="n">r</span><span class="o">.</span><span class="n">P_bPre</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">results</span><span class="p">)</span>
+<span class="n">total_heating_kWh</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span>  <span class="n">r</span><span class="o">.</span><span class="n">P_bPre</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">results</span><span class="p">)</span>
+<span class="n">total_electric_kWh</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">P_el</span> <span class="o">/</span> <span class="mf">1000.0</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">results</span><span class="p">)</span>  <span class="c1"># se P_el in W e step=1h</span>
+</code></pre></div>
+<p>KPI aggiuntivi consigliati:
+- energia specifica per volume trattato (<code>kWh/m³</code>);
+- rapporto recupero/assorbimento elettrico (<code>P_rec / P_el</code>);
+- ore in warning per identificare criticità di regolazione.</p>
+<h3 id="ottimizzazione-recuperatore"><strong>Ottimizzazione Recuperatore</strong><a class="headerlink" href="#ottimizzazione-recuperatore" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="c1"># Sensitivity su efficienza recuperatore</span>
+<span class="k">for</span> <span class="n">eta</span> <span class="ow">in</span> <span class="p">[</span><span class="mf">0.50</span><span class="p">,</span> <span class="mf">0.60</span><span class="p">,</span> <span class="mf">0.70</span><span class="p">,</span> <span class="mf">0.80</span><span class="p">]:</span>
+    <span class="n">params</span><span class="o">.</span><span class="n">eta_rec_max</span> <span class="o">=</span> <span class="n">eta</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">inputs</span><span class="p">)</span>
+    <span class="n">cop_rec</span> <span class="o">=</span> <span class="n">out</span><span class="o">.</span><span class="n">P_rec</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">out</span><span class="o">.</span><span class="n">P_el</span><span class="p">,</span> <span class="mf">1e-6</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;eta=</span><span class="si">{</span><span class="n">eta</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> | P_rec=</span><span class="si">{</span><span class="n">out</span><span class="o">.</span><span class="n">P_rec</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> kW | COP_rec=</span><span class="si">{</span><span class="n">cop_rec</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</code></pre></div>
+<p>Obiettivo: trovare il punto con miglior compromesso tra recupero aggiuntivo e costo elettrico complessivo.</p>
+<h3 id="analisi-parametrica-del-ricircolo"><strong>Analisi Parametrica del Ricircolo</strong><a class="headerlink" href="#analisi-parametrica-del-ricircolo" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+
+<span class="n">q_ric_range</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">params</span><span class="o">.</span><span class="n">Q_ric_max</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">q_ric</span> <span class="ow">in</span> <span class="n">q_ric_range</span><span class="p">:</span>
+    <span class="n">inputs</span><span class="o">.</span><span class="n">Q_ric_input</span> <span class="o">=</span> <span class="n">q_ric</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">inputs</span><span class="p">)</span>
+    <span class="c1"># Salvare KPI: P_bPre, P_rec, P_el, P_amb, condizioni SUP</span>
+</code></pre></div>
+<p>Questa analisi è utile per:
+- ottimizzare il bilancio tra qualità aria indoor e consumo energetico;
+- verificare la sensibilità del sistema in stagioni diverse;
+- identificare setpoint robusti per controllo automatico.</p>
+<hr />
+<h2 id="caso-data-driven-parametri-minimi-da-monitorare"><strong>Caso Data-Driven parametri minimi da monitorare</strong><a class="headerlink" href="#caso-data-driven-parametri-minimi-da-monitorare" title="Permanent link">&para;</a></h2>
+<p><strong>VARIABILI OBBLIGATORIE MINIME</strong></p>
+<ol>
+<li>
+<p>Condizioni Aria Esterna (ODA)</p>
+<ul>
+<li><strong><code>T_oda_input</code></strong> - Temperatura aria esterna [°C]</li>
+<li><strong><code>RH_oda_input</code></strong> - Umidità relativa aria esterna [%]</li>
+</ul>
+</li>
+<li>
+<p>Condizioni Aria di Ripresa (ETA)</p>
+<ul>
+<li><strong><code>T_eta_input</code></strong> - Temperatura aria ripresa dall'ambiente [°C]</li>
+<li><strong><code>RH_eta_input</code></strong> - Umidità relativa aria ripresa [%]</li>
+</ul>
+</li>
+<li>
+<p>Condizioni Aria di Mandata (SUP)</p>
+<ul>
+<li><strong><code>T_sup_input</code></strong> - Temperatura aria mandata misurata [°C]</li>
+<li><strong><code>RH_sup_input</code></strong> - Umidità relativa aria mandata [%]</li>
+</ul>
+</li>
+<li>
+<p>Portate</p>
+<ul>
+<li><strong><code>Q_sup_input</code></strong> - Portata volumetrica aria di mandata [m³/h]</li>
+<li><strong><code>Q_eta_input</code></strong> - Portata volumetrica aria di ripresa [m³/h]</li>
+</ul>
+</li>
+<li>
+<p>Stato Macchina</p>
+<ul>
+<li><strong><code>ON_OFF</code></strong> - Stato UTA (True/False)</li>
+</ul>
+</li>
+</ol>
+<p><strong>VARIABILI CONDIZIONALI (in base alla configurazione)</strong></p>
+<p><em>Se enable_recuperator = True:</em></p>
+<ul>
+<li><strong><code>T_eha_input</code></strong> - Temperatura aria espulsa dopo recuperatore [°C]</li>
+</ul>
+<p>Permette di calcolare l'efficienza del recuperatore</p>
+<p><em>Se presente ricircolo (calc_Q_ric = 2):</em></p>
+<ul>
+<li><strong><code>sig_ric_input</code></strong> - Segnale di controllo ricircolo [0-10]</li>
+</ul>
+<p><em>Oppure</em> <strong><code>Q_ric_input</code></strong> se si usa calc_Q_ric = 3</p>
+<p><em>Se si vuole calcolare energia batterie con precisione</em></p>
+<ul>
+<li><code>T_sat_input</code> - Temperatura superficie fredda/ADP [°C]</li>
+</ul>
+<p><u>Opzionale: se omesso, viene calcolato automaticamente dal punto di rugiada</u></p>
+<div class="admonition note">
+<p class="admonition-title">Approfondimento: <strong><code>calc_Q_ric</code>,<code>calc_Q_sup</code>,<code>calc_Q_eta</code></strong></p>
+<p>Questi tre parametri indicano come viene determinata la portata (Q) nelle rispettive sezioni dell'UTA. Sono modalità di calcolo alternative:</p>
+<p><strong><code>calc_Q_sup</code> - Portata aria di mandata. Determina come calcolare Q_sup (portata volumetrica aria di mandata)</strong>:</p>
+<ul>
+<li>
+<p><strong>calc_Q_sup = 1</strong> → VALORE FISSO: </p>
+<ul>
+<li>Usa il valore fisso definito in Q_sup_fixed (default: 10000 m³/h)</li>
+<li>Non richiede Q_sup_input</li>
+<li>Uso: quando la portata è costante e nota a priori</li>
+</ul>
+</li>
+<li>
+<p><strong>calc_Q_sup = 2</strong> → VALORE MISURATO</p>
+<ul>
+<li>Usa il valore fornito in Q_sup_input (da misuratore di portata)</li>
+<li>Richiede obbligatoriamente Q_sup_input</li>
+<li>Uso: valutazione data-driven con misuratore di portata installato</li>
+</ul>
+</li>
+</ul>
+<p><strong>calc_Q_eta - Portata aria di ripresa/estrazione. Determina come calcolare Q_eta (portata volumetrica aria di ripresa):</strong></p>
+<ul>
+<li>
+<p><strong>calc_Q_eta = 1</strong> → VALORE FISSO</p>
+<ul>
+<li>Usa il valore fisso definito in Q_eta_fixed (default: 10000 m³/h)</li>
+<li>Non richiede Q_eta_input</li>
+<li>Uso: quando la portata è costante e nota a priori</li>
+</ul>
+</li>
+<li>
+<p><strong>calc_Q_eta = 2</strong> → VALORE MISURATO</p>
+<ul>
+<li>Usa il valore fornito in Q_eta_input (da misuratore di portata)</li>
+<li>Richiede obbligatoriamente Q_eta_input</li>
+<li>Uso: valutazione data-driven con misuratore di portata installato</li>
+</ul>
+</li>
+</ul>
+<p><strong>calc_Q_ric - Portata aria di ricircolo. Determina come calcolare Q_ric (portata volumetrica aria di ricircolo):</strong></p>
+<ul>
+<li>
+<p><strong>calc_Q_ric = 1</strong> → VALORE FISSO</p>
+<ul>
+<li>Usa il valore fisso definito in Q_ric_fixed (default: 0 m³/h)</li>
+<li>Non richiede input</li>
+<li>Uso: UTA senza ricircolo o con ricircolo fisso noto</li>
+</ul>
+</li>
+<li>
+<p><strong>calc_Q_ric = 2</strong> → DA SEGNALE DI CONTROLLO (0-10V / 4-20mA)</p>
+<ul>
+<li>Calcola Q_ric da un segnale analogico sig_ric_input (range: sig_ric_min ... sig_ric_max)</li>
+</ul>
+<p>Formula:
+Q_ric_perc = (sig_ric - sig_ric_min) / (sig_ric_max - sig_ric_min) × 100%
+Q_ric = Q_ric_max × Q_ric_perc / 100</p>
+<ul>
+<li>Richiede sig_ric_input</li>
+<li>Uso: ricircolo controllato da serranda motorizzata con feedback analogico</li>
+</ul>
+</li>
+<li>
+<p><strong>calc_Q_ric = 3</strong> → VALORE MISURATO DIRETTO</p>
+<ul>
+<li>Usa il valore fornito in Q_ric_input (da misuratore di portata dedicato)</li>
+<li>Richiede Q_ric_input</li>
+<li>Uso: ricircolo con misuratore di portata installato</li>
+</ul>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code>SCHEMA LOGICO
+┌─────────────────────────────────────────────────────┐
+│ PORTATA              │ MODALITÀ DI CALCOLO          │
+├─────────────────────────────────────────────────────┤
+│ Q_sup (mandata)      │ 1=fisso  2=misurato          │
+│ Q_eta (ripresa)      │ 1=fisso  2=misurato          │
+│ Q_ric (ricircolo)    │ 1=fisso  2=segnale  3=misur. │
+└─────────────────────────────────────────────────────┘
+</code></pre></div>
+<p><strong>ESEMPI PRATICI</strong></p>
+<div class="highlight"><pre><span></span><code><span class="n">Esempio</span> <span class="mi">1</span><span class="p">:</span> <span class="n">UTA</span> <span class="n">con</span> <span class="n">portate</span> <span class="n">fisse</span> <span class="p">(</span><span class="n">progetto</span><span class="p">)</span>
+<span class="n">pythonparams</span> <span class="o">=</span> <span class="n">AHUParams</span><span class="p">(</span>
+    <span class="n">calc_Q_sup</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>        <span class="c1"># Usa Q_sup_fixed = 10000 m³/h</span>
+    <span class="n">calc_Q_eta</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>        <span class="c1"># Usa Q_eta_fixed = 10000 m³/h</span>
+    <span class="n">calc_Q_ric</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>        <span class="c1"># Nessun ricircolo (Q_ric_fixed = 0)</span>
+    <span class="n">Q_sup_fixed</span><span class="o">=</span><span class="mf">10000.0</span><span class="p">,</span>
+    <span class="n">Q_eta_fixed</span><span class="o">=</span><span class="mf">10000.0</span><span class="p">,</span>
+    <span class="n">Q_ric_fixed</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="c1"># Non servono Q_sup_input, Q_eta_input, sig_ric_input</span>
+<span class="n">Esempio</span> <span class="mi">2</span><span class="p">:</span> <span class="n">UTA</span> <span class="n">monitorata</span> <span class="p">(</span><span class="n">data</span><span class="o">-</span><span class="n">driven</span><span class="p">)</span>
+<span class="n">pythonparams</span> <span class="o">=</span> <span class="n">AHUParams</span><span class="p">(</span>
+    <span class="n">calc_Q_sup</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>        <span class="c1"># Legge misuratore portata mandata</span>
+    <span class="n">calc_Q_eta</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>        <span class="c1"># Legge misuratore portata ripresa</span>
+    <span class="n">calc_Q_ric</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>        <span class="c1"># Nessun ricircolo</span>
+<span class="p">)</span>
+
+<span class="n">inputs</span> <span class="o">=</span> <span class="n">AHUInputs</span><span class="p">(</span>
+    <span class="n">Q_sup_input</span><span class="o">=</span><span class="mf">9500.0</span><span class="p">,</span>  <span class="c1"># OBBLIGATORIO (da misuratore)</span>
+    <span class="n">Q_eta_input</span><span class="o">=</span><span class="mf">9200.0</span><span class="p">,</span>  <span class="c1"># OBBLIGATORIO (da misuratore)</span>
+    <span class="c1"># sig_ric_input non serve</span>
+<span class="p">)</span>
+<span class="n">Esempio</span> <span class="mi">3</span><span class="p">:</span> <span class="n">UTA</span> <span class="n">con</span> <span class="n">ricircolo</span> <span class="n">variabile</span>
+<span class="n">pythonparams</span> <span class="o">=</span> <span class="n">AHUParams</span><span class="p">(</span>
+    <span class="n">calc_Q_sup</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>        <span class="c1"># Portata mandata misurata</span>
+    <span class="n">calc_Q_eta</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>        <span class="c1"># Portata ripresa misurata</span>
+    <span class="n">calc_Q_ric</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>        <span class="c1"># Ricircolo da segnale 0-10V</span>
+    <span class="n">Q_ric_max</span><span class="o">=</span><span class="mf">5000.0</span><span class="p">,</span>    <span class="c1"># Portata massima ricircolo</span>
+    <span class="n">sig_ric_min</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>     <span class="c1"># 0V = 0% ricircolo</span>
+    <span class="n">sig_ric_max</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span>    <span class="c1"># 10V = 100% ricircolo</span>
+<span class="p">)</span>
+
+<span class="n">inputs</span> <span class="o">=</span> <span class="n">AHUInputs</span><span class="p">(</span>
+    <span class="n">Q_sup_input</span><span class="o">=</span><span class="mf">10000.0</span><span class="p">,</span>
+    <span class="n">Q_eta_input</span><span class="o">=</span><span class="mf">10000.0</span><span class="p">,</span>
+    <span class="n">sig_ric_input</span><span class="o">=</span><span class="mf">3.0</span><span class="p">,</span>   <span class="c1"># OBBLIGATORIO (3V → 30% ricircolo → 1500 m³/h)</span>
+<span class="p">)</span>
+</code></pre></div>
+<p><strong>RIEPILOGO</strong></p>
+<div class="highlight"><pre><span></span><code>┌─────────────────────────────────────────────────────────────────────────────┐
+| Riepilogo      | Modalità | Input richiesto | Uso tipico                    |
+|----------------|----------|-----------------|-------------------------------|
+| `calc_Q_sup=1` | Fisso    | Nessuno         | Progetto/simulazione          |
+| `calc_Q_sup=2` | Misurato | `Q_sup_input`   | Monitoraggio reale            |
+| `calc_Q_eta=1` | Fisso    | Nessuno         | Progetto/simulazione          |
+| `calc_Q_eta=2` | Misurato | `Q_eta_input`   | Monitoraggio reale            |
+| `calc_Q_ric=1` | Fisso    | Nessuno         | Senza ricircolo o fisso       |
+| `calc_Q_ric=2` | Segnale  | `sig_ric_input` | Serranda motorizzata          |
+| `calc_Q_ric=3` | Misurato | `Q_ric_input`   | Ricircolo misurato            |
+└─────────────────────────────────────────────────────────────────────────────┘
+</code></pre></div>
+</div>
+<p><span style="color:#c62828;"><u><strong>Per analisi data-driven: usa sempre calc_Q_sup=2 e calc_Q_eta=2 con misuratori installati.</strong></u></span></p>
+<p><strong>SCHEMA DI MONITORAGGIO MINIMO</strong></p>
+<div class="highlight"><pre><span></span><code>┌─────────────────────────────────────────────────┐
+│ SENSORI OBBLIGATORI (6 punti di misura)         │
+├─────────────────────────────────────────────────┤
+│ 1. T_oda, RH_oda    → Sonda aria esterna        │
+│ 2. T_eta, RH_eta    → Sonda aria ripresa        │
+│ 3. T_sup, RH_sup    → Sonda aria mandata        │
+│ 4. Q_sup            → Misuratore portata        │
+│ 5. Q_eta            → Misuratore portata        │
+│ 6. ON_OFF           → Stato UTA (BMS)           │
+└─────────────────────────────────────────────────┘
+</code></pre></div>
+<p><strong>CONFIGURAZIONE PARAMETRI PER CASO BASE</strong>*
+<div class="highlight"><pre><span></span><code><span class="n">pythonparams</span> <span class="o">=</span> <span class="n">AHUParams</span><span class="p">(</span>
+    <span class="n">meteo_ext</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>           <span class="c1"># Usa sensori locali</span>
+    <span class="n">enable_recuperator</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>   <span class="c1"># Se presente</span>
+    <span class="n">enable_umi</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>          <span class="c1"># Disabilita se non serve</span>
+    <span class="n">enable_b_post</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>       <span class="c1"># Disabilita se non serve</span>
+    <span class="n">calc_Q_sup</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>              <span class="c1"># Usa Q_sup_input misurato</span>
+    <span class="n">calc_Q_eta</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>              <span class="c1"># Usa Q_eta_input misurato</span>
+    <span class="n">calc_Q_ric</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>              <span class="c1"># Nessun ricircolo (o fisso)</span>
+<span class="p">)</span>
+
+<span class="n">inputs</span> <span class="o">=</span> <span class="n">AHUInputs</span><span class="p">(</span>
+    <span class="n">ON_OFF</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="c1"># OBBLIGATORI:</span>
+    <span class="n">T_oda_input</span><span class="o">=...</span><span class="p">,</span>    <span class="c1"># Da sensore</span>
+    <span class="n">RH_oda_input</span><span class="o">=...</span><span class="p">,</span>   <span class="c1"># Da sensore</span>
+    <span class="n">T_eta_input</span><span class="o">=...</span><span class="p">,</span>    <span class="c1"># Da sensore</span>
+    <span class="n">RH_eta_input</span><span class="o">=...</span><span class="p">,</span>   <span class="c1"># Da sensore</span>
+    <span class="n">T_sup_input</span><span class="o">=...</span><span class="p">,</span>    <span class="c1"># Da sensore</span>
+    <span class="n">RH_sup_input</span><span class="o">=...</span><span class="p">,</span>   <span class="c1"># Da sensore</span>
+    <span class="n">Q_sup_input</span><span class="o">=...</span><span class="p">,</span>    <span class="c1"># Da misuratore</span>
+    <span class="n">Q_eta_input</span><span class="o">=...</span><span class="p">,</span>    <span class="c1"># Da misuratore</span>
+    <span class="c1"># CONDIZIONALI:</span>
+    <span class="n">T_eha_input</span><span class="o">=...</span><span class="p">,</span>    <span class="c1"># Se enable_recuperator=True</span>
+<span class="p">)</span>
+</code></pre></div></p>
+<h2 id="conclusioni"><strong>Conclusioni</strong><a class="headerlink" href="#conclusioni" title="Permanent link">&para;</a></h2>
+<p>Dalla riga di processo <strong><code>ODA → REC → MIX → PRE → UMI → SUP</code></strong>, il modello fornisce una rappresentazione coerente dei bilanci di:
+- massa (aria secca + vapore),
+- energia (entalpia),
+- potenza elettrica e termica.</p>
+<p><u><strong>In dettaglio</strong></u> :</p>
+<ul>
+<li><strong><code>ODA</code></strong>: Outdoor Air: aria esterna in ingresso. Qui si leggono le condizioni meteo (T, RH) e ricavi stato psicrometrico (W, h, ρ).</li>
+<li><strong><code>REC</code></strong>: Recuperatore: pre-trattamento tramite scambio con l’aria estratta (ETA/EHA sul ramo espulsione).In questo modello è soprattutto scambio sensibile: cambia soprattutto T, mentre W resta quasi invariata.</li>
+<li><strong><code>MIX</code></strong>: Mixing box: miscela tra aria esterna recuperata (REC) e aria di ricircolo.
+Lo stato MIX è una media pesata sulle portate massiche di aria secca</li>
+<li><strong><code>PRE (Batteria PRE)</code></strong>: batteria principale. In raffreddamento abbassa T e può ridurre W (deumidificazione con condensa). In riscaldamento aumenta T con W quasi costante.</li>
+<li><strong><code>UMI (Umidificatore)</code></strong>: aggiunge umidità se richiesta dal setpoint. Se adiabatico: W sale e T tende a scendere. Se a vapore: W sale con effetto quasi isotermo.</li>
+<li><strong><code>SUP</code></strong> (Supply): stato finale immesso in ambiente.
+È il punto di consegna alla zona e quello usato per valutare comfort e carico verso il locale.</li>
+</ul>
+<p><u><strong>Punti di forza operativi</strong></u>:</p>
+<ul>
+<li>supporto al dimensionamento preliminare di recuperatore, batterie e umidificazione;</li>
+<li>diagnosi tramite <code>debug</code> e <code>warnings</code>;</li>
+<li>valutazione energetica con KPI facilmente aggregabili nel tempo;</li>
+<li>visualizzazione psicrometrica per interpretazione immediata dei fenomeni.</li>
+</ul>
+<p>Il risultato è un framework utile sia in fase di progettazione sia in esercizio, soprattutto quando si devono confrontare setpoint, strategie di controllo e prestazioni misurate.</p>
+<div class="highlight"><pre><span></span><code>Portata aria di ricircolo
+</code></pre></div>
+<p>calc_Q_sup: calcolo portata aria di mandata
+calc_Q_eta: calcolo portata aria di ripresa/estrazione.
+calc_Q_ric: calcolo portata aria di ricircolo
+Q_ric: Portata di ricircolo (aria ambiente riutilizzata)</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "content.action.edit"], "search": "../assets/javascripts/workers/search.07f07601.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.56dfad97.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

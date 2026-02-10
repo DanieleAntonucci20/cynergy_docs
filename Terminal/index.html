@@ -1,0 +1,1290 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://<your-github-username>.github.io/<your-repo-name>/Terminal/">
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../AHU_Model/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.34">
+    
+    
+      
+        <title>Terminal - Cynergy Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.35f28582.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../assets/css/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#terminalsmodel-readme" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Cynergy Docs" class="md-header__button md-logo" aria-label="Cynergy Docs" data-md-component="logo">
+      
+  <img src="../assets/images/favicon.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Cynergy Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Terminal
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/<your-github-username>/<your-repo-name>" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    <your-github-username>/<your-repo-name>
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Cynergy Docs" class="md-nav__button md-logo" aria-label="Cynergy Docs" data-md-component="logo">
+      
+  <img src="../assets/images/favicon.png" alt="logo">
+
+    </a>
+    Cynergy Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/<your-github-username>/<your-repo-name>" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    <your-github-username>/<your-repo-name>
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Terminal
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Terminal
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#contenuto-dello-script" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contenuto dello script
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unita-di-misura-importantissimo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Unità di misura (importantissimo)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unità di misura (importantissimo)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#parametri-fluido-default-acqua" class="md-nav__link">
+    <span class="md-ellipsis">
+      Parametri fluido (default acqua)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#input-bms" class="md-nav__link">
+    <span class="md-ellipsis">
+      Input (BMS)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#output" class="md-nav__link">
+    <span class="md-ellipsis">
+      Output
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#formule-fisiche-usate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Formule fisiche usate
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Formule fisiche usate">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-conversione-della-portata-da-lh-a-m3s" class="md-nav__link">
+    <span class="md-ellipsis">
+      1) Conversione della portata da l/h a m³/s
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-dalla-portata-volumetrica-alla-portata-massica" class="md-nav__link">
+    <span class="md-ellipsis">
+      2) Dalla portata volumetrica alla portata massica
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-salto-termico" class="md-nav__link">
+    <span class="md-ellipsis">
+      3) Salto termico
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-potenza-termica-trasportata-dal-fluido" class="md-nav__link">
+    <span class="md-ellipsis">
+      4) Potenza termica trasportata dal fluido
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-conversione-w-kw-e-logica-onoff" class="md-nav__link">
+    <span class="md-ellipsis">
+      5) Conversione W → kW e logica ON/OFF
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cosa-fa-lo-script-passo-passo-esecuzione-runtime" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cosa fa lo script passo-passo (esecuzione “runtime”)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cosa fa lo script passo-passo (esecuzione “runtime”)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-definizione-dei-parametri-terminalsparams" class="md-nav__link">
+    <span class="md-ellipsis">
+      A) Definizione dei parametri: TerminalsParams
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-definizione-degli-input-terminalsinputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      B) Definizione degli input: TerminalsInputs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-definizione-degli-output-terminalsoutputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      C) Definizione degli output: TerminalsOutputs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-il-modello-terminalsmodel" class="md-nav__link">
+    <span class="md-ellipsis">
+      D) Il modello: TerminalsModel
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="D) Il modello: TerminalsModel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#d1-costruttore-__init__" class="md-nav__link">
+    <span class="md-ellipsis">
+      D1) Costruttore __init__
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d2-helper-_warn_or_raise" class="md-nav__link">
+    <span class="md-ellipsis">
+      D2) Helper _warn_or_raise
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-il-motore-computeself-u-terminalsinputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      E) Il motore: compute(self, u: TerminalsInputs)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="E) Il motore: compute(self, u: TerminalsInputs)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#e1-inizializza-contenitori" class="md-nav__link">
+    <span class="md-ellipsis">
+      E1) Inizializza contenitori
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e2-controlli-di-plausibilita-soft" class="md-nav__link">
+    <span class="md-ellipsis">
+      E2) Controlli di plausibilità (soft)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e3-equazioni-principali" class="md-nav__link">
+    <span class="md-ellipsis">
+      E3) Equazioni principali
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e4-popola-debug" class="md-nav__link">
+    <span class="md-ellipsis">
+      E4) Popola debug
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e5-ritorna-loutput" class="md-nav__link">
+    <span class="md-ellipsis">
+      E5) Ritorna l’output
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#esempi-inclusi-nello-script-_example" class="md-nav__link">
+    <span class="md-ellipsis">
+      Esempi inclusi nello script (_example())
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Esempi inclusi nello script (_example())">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-heating-t_in-t_out" class="md-nav__link">
+    <span class="md-ellipsis">
+      1) Heating (T_in &gt; T_out)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-cooling-t_in-t_out" class="md-nav__link">
+    <span class="md-ellipsis">
+      2) Cooling (T_in &lt; T_out)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      3) OFF
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#note-ingegneristiche" class="md-nav__link">
+    <span class="md-ellipsis">
+      Note ingegneristiche
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#esecuzione" class="md-nav__link">
+    <span class="md-ellipsis">
+      Esecuzione
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AHU_Model/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Air Handling Unit
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#contenuto-dello-script" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contenuto dello script
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unita-di-misura-importantissimo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Unità di misura (importantissimo)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Unità di misura (importantissimo)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#parametri-fluido-default-acqua" class="md-nav__link">
+    <span class="md-ellipsis">
+      Parametri fluido (default acqua)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#input-bms" class="md-nav__link">
+    <span class="md-ellipsis">
+      Input (BMS)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#output" class="md-nav__link">
+    <span class="md-ellipsis">
+      Output
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#formule-fisiche-usate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Formule fisiche usate
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Formule fisiche usate">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-conversione-della-portata-da-lh-a-m3s" class="md-nav__link">
+    <span class="md-ellipsis">
+      1) Conversione della portata da l/h a m³/s
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-dalla-portata-volumetrica-alla-portata-massica" class="md-nav__link">
+    <span class="md-ellipsis">
+      2) Dalla portata volumetrica alla portata massica
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-salto-termico" class="md-nav__link">
+    <span class="md-ellipsis">
+      3) Salto termico
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-potenza-termica-trasportata-dal-fluido" class="md-nav__link">
+    <span class="md-ellipsis">
+      4) Potenza termica trasportata dal fluido
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-conversione-w-kw-e-logica-onoff" class="md-nav__link">
+    <span class="md-ellipsis">
+      5) Conversione W → kW e logica ON/OFF
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cosa-fa-lo-script-passo-passo-esecuzione-runtime" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cosa fa lo script passo-passo (esecuzione “runtime”)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cosa fa lo script passo-passo (esecuzione “runtime”)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-definizione-dei-parametri-terminalsparams" class="md-nav__link">
+    <span class="md-ellipsis">
+      A) Definizione dei parametri: TerminalsParams
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-definizione-degli-input-terminalsinputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      B) Definizione degli input: TerminalsInputs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-definizione-degli-output-terminalsoutputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      C) Definizione degli output: TerminalsOutputs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-il-modello-terminalsmodel" class="md-nav__link">
+    <span class="md-ellipsis">
+      D) Il modello: TerminalsModel
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="D) Il modello: TerminalsModel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#d1-costruttore-__init__" class="md-nav__link">
+    <span class="md-ellipsis">
+      D1) Costruttore __init__
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d2-helper-_warn_or_raise" class="md-nav__link">
+    <span class="md-ellipsis">
+      D2) Helper _warn_or_raise
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-il-motore-computeself-u-terminalsinputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      E) Il motore: compute(self, u: TerminalsInputs)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="E) Il motore: compute(self, u: TerminalsInputs)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#e1-inizializza-contenitori" class="md-nav__link">
+    <span class="md-ellipsis">
+      E1) Inizializza contenitori
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e2-controlli-di-plausibilita-soft" class="md-nav__link">
+    <span class="md-ellipsis">
+      E2) Controlli di plausibilità (soft)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e3-equazioni-principali" class="md-nav__link">
+    <span class="md-ellipsis">
+      E3) Equazioni principali
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e4-popola-debug" class="md-nav__link">
+    <span class="md-ellipsis">
+      E4) Popola debug
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e5-ritorna-loutput" class="md-nav__link">
+    <span class="md-ellipsis">
+      E5) Ritorna l’output
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#esempi-inclusi-nello-script-_example" class="md-nav__link">
+    <span class="md-ellipsis">
+      Esempi inclusi nello script (_example())
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Esempi inclusi nello script (_example())">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-heating-t_in-t_out" class="md-nav__link">
+    <span class="md-ellipsis">
+      1) Heating (T_in &gt; T_out)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-cooling-t_in-t_out" class="md-nav__link">
+    <span class="md-ellipsis">
+      2) Cooling (T_in &lt; T_out)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      3) OFF
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#note-ingegneristiche" class="md-nav__link">
+    <span class="md-ellipsis">
+      Note ingegneristiche
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#esecuzione" class="md-nav__link">
+    <span class="md-ellipsis">
+      Esecuzione
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/<your-github-username>/<your-repo-name>/edit/master/docs/Terminal.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="terminalsmodel-readme">TerminalsModel — README<a class="headerlink" href="#terminalsmodel-readme" title="Permanent link">&para;</a></h1>
+<p>Questo repository contiene uno script Python che replica un componente relativo a un “<strong>distribution header</strong> / collettore di distribuzione<strong>” per impianti idronici (acqua), calcolando la </strong>potenza termica distribuita** a partire da:
+- temperatura di mandata/ritorno (o ingresso/uscita),
+- portata volumetrica,
+- proprietà del fluido (densità e calore specifico),
+- stato di abilitazione ON/OFF.</p>
+<p>L’obiettivo principale è ottenere <strong>P_d</strong> (kW), con segno:
+- <strong>P_d &gt; 0</strong> ⇒ riscaldamento (T_in &gt; T_out)
+- <strong>P_d &lt; 0</strong> ⇒ raffrescamento (T_in &lt; T_out)
+- <strong>P_d = 0</strong> ⇒ quando <code>ON_OFF</code> è <code>False</code></p>
+<hr />
+<h2 id="contenuto-dello-script">Contenuto dello script<a class="headerlink" href="#contenuto-dello-script" title="Permanent link">&para;</a></h2>
+<p>Lo script definisce:</p>
+<ol>
+<li><strong>Dataclass di parametri</strong>: <code>TerminalsParams</code>  </li>
+<li><strong>Dataclass di input BMS</strong>: <code>TerminalsInputs</code>  </li>
+<li><strong>Dataclass di output</strong>: <code>TerminalsOutputs</code>  </li>
+<li><strong>Modello di calcolo</strong>: <code>TerminalsModel</code> con metodo <code>compute()</code>  </li>
+<li><strong>Funzione demo</strong>: <code>_example()</code> che esegue 3 casi (heating, cooling, OFF)</li>
+</ol>
+<hr />
+<h2 id="unita-di-misura-importantissimo">Unità di misura (importantissimo)<a class="headerlink" href="#unita-di-misura-importantissimo" title="Permanent link">&para;</a></h2>
+<h3 id="parametri-fluido-default-acqua">Parametri fluido (default acqua)<a class="headerlink" href="#parametri-fluido-default-acqua" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>rho</code> = <strong>1000.0 kg/m³</strong> (densità)</li>
+<li><code>cp</code> = <strong>4186.0 J/(kg·K)</strong> (calore specifico)</li>
+</ul>
+<h3 id="input-bms">Input (BMS)<a class="headerlink" href="#input-bms" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>T_in</code>, <code>T_out</code>: Temperatura di mandata e ritorno del fluido in <strong>°C</strong></li>
+<li><code>Q</code>: portata del fluido <strong>l/h</strong> (litri/ora)</li>
+<li><code>W_p</code>: <strong>W</strong> (potenza elettrica pompa) — solo diagnostica/debug</li>
+<li><code>W_v</code>: <strong>W</strong> (potenza elettrica terminale/valvola/fancoil) — solo diagnostica/debug</li>
+<li><code>ON_OFF</code>: quando il dispositivo è acceso o spento <strong>boolean</strong></li>
+</ul>
+<h3 id="output">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>P_d</code>: <strong>kW</strong> (potenza termica distribuita; segno +/− come sotto)</li>
+<li><code>warnings</code>: lista di stringhe (controlli di plausibilità)</li>
+<li><code>debug</code>: dizionario con valori intermedi (unità SI)</li>
+</ul>
+<hr />
+<h2 id="formule-fisiche-usate">Formule fisiche usate<a class="headerlink" href="#formule-fisiche-usate" title="Permanent link">&para;</a></h2>
+<p>Lo script implementa la classica equazione della potenza termica in un circuito idronico:</p>
+<h3 id="1-conversione-della-portata-da-lh-a-m3s">1) Conversione della portata da l/h a m³/s<a class="headerlink" href="#1-conversione-della-portata-da-lh-a-m3s" title="Permanent link">&para;</a></h3>
+<p><strong>Perché:</strong> le formule SI richiedono m³/s.</p>
+<ul>
+<li>1 litro = 1e-3 m³  </li>
+<li>1 ora = 3600 s  </li>
+</ul>
+<p>Quindi:</p>
+<div class="arithmatex">\[
+Q_{m^3/s} = \frac{Q_{l/h}}{3\,600\,000}
+\]</div>
+<p>Nello script:
+<div class="highlight"><pre><span></span><code><span class="n">Q_m3s</span> <span class="o">=</span> <span class="n">u</span><span class="o">.</span><span class="n">Q</span> <span class="o">/</span> <span class="mf">3_600_000.0</span>
+</code></pre></div></p>
+<hr />
+<h3 id="2-dalla-portata-volumetrica-alla-portata-massica">2) Dalla portata volumetrica alla portata massica<a class="headerlink" href="#2-dalla-portata-volumetrica-alla-portata-massica" title="Permanent link">&para;</a></h3>
+<p>Relazione fondamentale:</p>
+<div class="arithmatex">\[
+\dot{m} = \rho \cdot \dot{V}
+\]</div>
+<p>dove:</p>
+<ul>
+<li><span class="arithmatex">\(\dot{m}\)</span> = portata massica <strong>kg/s</strong></li>
+<li><span class="arithmatex">\(\rho\)</span> = densità <strong>kg/m³</strong></li>
+<li><span class="arithmatex">\(\dot{V}\)</span> = portata volumetrica <strong>m³/s</strong></li>
+</ul>
+<p>Nello script:
+<div class="highlight"><pre><span></span><code><span class="n">m_flow</span> <span class="o">=</span> <span class="n">Q_m3s</span> <span class="o">*</span> <span class="n">p</span><span class="o">.</span><span class="n">rho</span>
+</code></pre></div></p>
+<hr />
+<h3 id="3-salto-termico">3) Salto termico<a class="headerlink" href="#3-salto-termico" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\Delta T = T_{in} - T_{out}
+\]</div>
+<p>Nello script:
+<div class="highlight"><pre><span></span><code><span class="n">DeltaT</span> <span class="o">=</span> <span class="n">u</span><span class="o">.</span><span class="n">T_in</span> <span class="o">-</span> <span class="n">u</span><span class="o">.</span><span class="n">T_out</span>
+</code></pre></div></p>
+<hr />
+<h3 id="4-potenza-termica-trasportata-dal-fluido">4) Potenza termica trasportata dal fluido<a class="headerlink" href="#4-potenza-termica-trasportata-dal-fluido" title="Permanent link">&para;</a></h3>
+<p>Formula base di scambio termico in regime stazionario:</p>
+<div class="arithmatex">\[
+P_{th} = \dot{m} \cdot c_p \cdot \Delta T
+\]</div>
+<p>dove:</p>
+<ul>
+<li><span class="arithmatex">\(P_{th}\)</span>  Potenza termica in <strong>W</strong></li>
+<li><span class="arithmatex">\(\dot{m}\)</span> Portata massica in <strong>kg/s</strong></li>
+<li><span class="arithmatex">\(c_p\)</span> Capacità termica specifica in <strong>J/(kg·K)</strong></li>
+<li><span class="arithmatex">\(\Delta T\)</span> Salto termico in <strong>K</strong></li>
+</ul>
+<p>Nello script:
+<div class="highlight"><pre><span></span><code><span class="n">P_thermal_W</span> <span class="o">=</span> <span class="n">m_flow</span> <span class="o">*</span> <span class="n">p</span><span class="o">.</span><span class="n">cp</span> <span class="o">*</span> <span class="n">DeltaT</span>
+</code></pre></div></p>
+<hr />
+<h3 id="5-conversione-w-kw-e-logica-onoff">5) Conversione W → kW e logica ON/OFF<a class="headerlink" href="#5-conversione-w-kw-e-logica-onoff" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+P_{d,kW} =
+\begin{cases}
+\frac{P_{th}}{1000} &amp; \text{se ON\_OFF = True}\\
+0 &amp; \text{se ON\_OFF = False}
+\end{cases}
+\]</div>
+<p>Nello script:
+<div class="highlight"><pre><span></span><code><span class="n">P_d_kW</span> <span class="o">=</span> <span class="p">(</span><span class="n">P_thermal_W</span> <span class="o">/</span> <span class="mf">1000.0</span><span class="p">)</span> <span class="k">if</span> <span class="n">u</span><span class="o">.</span><span class="n">ON_OFF</span> <span class="k">else</span> <span class="mf">0.0</span>
+</code></pre></div></p>
+<hr />
+<h2 id="cosa-fa-lo-script-passo-passo-esecuzione-runtime">Cosa fa lo script passo-passo (esecuzione “runtime”)<a class="headerlink" href="#cosa-fa-lo-script-passo-passo-esecuzione-runtime" title="Permanent link">&para;</a></h2>
+<h3 id="a-definizione-dei-parametri-terminalsparams">A) Definizione dei parametri: <code>TerminalsParams</code><a class="headerlink" href="#a-definizione-dei-parametri-terminalsparams" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="nd">@dataclass</span>
+<span class="k">class</span> <span class="nc">TerminalsParams</span><span class="p">:</span>
+    <span class="n">rho</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1000.0</span>
+    <span class="n">cp</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">4186.0</span>
+    <span class="n">T_min_c</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="o">-</span><span class="mf">10.0</span>
+    <span class="n">T_max_c</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">120.0</span>
+    <span class="n">Q_min_lph</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span>
+    <span class="n">Q_max_lph</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1_000_000.0</span>
+</code></pre></div>
+<ul>
+<li>Imposta proprietà acqua (<code>rho</code>, <code>cp</code>)</li>
+<li>Definisce limiti “di buon senso” per temperature e portata<br />
+<strong>Nota:</strong> questi limiti generano <strong>warning</strong> (o errori se <code>strict=True</code>), ma non modificano il calcolo.</li>
+</ul>
+<hr />
+<h3 id="b-definizione-degli-input-terminalsinputs">B) Definizione degli input: <code>TerminalsInputs</code><a class="headerlink" href="#b-definizione-degli-input-terminalsinputs" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="nd">@dataclass</span>
+<span class="k">class</span> <span class="nc">TerminalsInputs</span><span class="p">:</span>
+    <span class="n">ON_OFF</span><span class="p">:</span> <span class="nb">bool</span>
+    <span class="n">T_in</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">T_out</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">Q</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">W_p</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span>
+    <span class="n">W_v</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span>
+</code></pre></div>
+<ul>
+<li>Dati che arrivano tipicamente da un BMS/SCADA o da una simulazione.</li>
+<li><code>W_p</code>- Potenza elettrica pompa - e <code>W_v</code>- Potenza elettrica valvola - sono acquisiti ma <strong>non entrano</strong> nella formula di <code>P_d</code>.</li>
+</ul>
+<hr />
+<h3 id="c-definizione-degli-output-terminalsoutputs">C) Definizione degli output: <code>TerminalsOutputs</code><a class="headerlink" href="#c-definizione-degli-output-terminalsoutputs" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="nd">@dataclass</span>
+<span class="k">class</span> <span class="nc">TerminalsOutputs</span><span class="p">:</span>
+    <span class="n">P_d</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">warnings</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
+    <span class="n">debug</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span>
+</code></pre></div>
+<ul>
+<li><code>P_d</code> - potenza erogata dal terminal - è il risultato principale</li>
+<li><code>warnings</code> serve per diagnostica e data quality</li>
+<li><code>debug</code> contiene tutti gli intermedi (utili per audit e troubleshooting)</li>
+</ul>
+<hr />
+<h3 id="d-il-modello-terminalsmodel">D) Il modello: <code>TerminalsModel</code><a class="headerlink" href="#d-il-modello-terminalsmodel" title="Permanent link">&para;</a></h3>
+<h4 id="d1-costruttore-__init__">D1) Costruttore <code>__init__</code><a class="headerlink" href="#d1-costruttore-__init__" title="Permanent link">&para;</a></h4>
+<p><div class="highlight"><pre><span></span><code><span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">strict</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">):</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">p</span> <span class="o">=</span> <span class="n">params</span> <span class="ow">or</span> <span class="n">TerminalsParams</span><span class="p">()</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">strict</span> <span class="o">=</span> <span class="n">strict</span>
+</code></pre></div>
+- Se non passi parametri, usa i default (acqua).
+- <code>strict=False</code>: genera warning invece di errori.
+- <code>strict=True</code>: qualsiasi anomalia controllata → <code>ValueError</code>.</p>
+<h4 id="d2-helper-_warn_or_raise">D2) Helper <code>_warn_or_raise</code><a class="headerlink" href="#d2-helper-_warn_or_raise" title="Permanent link">&para;</a></h4>
+<p><div class="highlight"><pre><span></span><code><span class="nd">@staticmethod</span>
+<span class="k">def</span> <span class="nf">_warn_or_raise</span><span class="p">(</span><span class="n">warnings</span><span class="p">,</span> <span class="n">msg</span><span class="p">,</span> <span class="n">strict</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">strict</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="n">msg</span><span class="p">)</span>
+    <span class="n">warnings</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">msg</span><span class="p">)</span>
+</code></pre></div>
+- Centralizza la gestione warning vs eccezioni.</p>
+<hr />
+<h3 id="e-il-motore-computeself-u-terminalsinputs">E) Il motore: <code>compute(self, u: TerminalsInputs)</code><a class="headerlink" href="#e-il-motore-computeself-u-terminalsinputs" title="Permanent link">&para;</a></h3>
+<h4 id="e1-inizializza-contenitori">E1) Inizializza contenitori<a class="headerlink" href="#e1-inizializza-contenitori" title="Permanent link">&para;</a></h4>
+<div class="highlight"><pre><span></span><code><span class="n">warnings</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="n">dbg</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+</code></pre></div>
+<h4 id="e2-controlli-di-plausibilita-soft">E2) Controlli di plausibilità (soft)<a class="headerlink" href="#e2-controlli-di-plausibilita-soft" title="Permanent link">&para;</a></h4>
+<p>Esegue check su:</p>
+<ul>
+<li><code>T_in</code> e <code>T_out</code> tra <code>T_min_c</code> e <code>T_max_c</code></li>
+<li><code>Q</code> tra <code>Q_min_lph</code> e <code>Q_max_lph</code></li>
+<li><code>Q &gt;= 0</code> (una portata negativa è “non fisica” nel modello)</li>
+</ul>
+<p>Esempio:
+<div class="highlight"><pre><span></span><code><span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">T_min_c</span> <span class="o">&lt;=</span> <span class="n">u</span><span class="o">.</span><span class="n">T_in</span> <span class="o">&lt;=</span> <span class="n">p</span><span class="o">.</span><span class="n">T_max_c</span><span class="p">):</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">_warn_or_raise</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>Importante:</strong> questi controlli NON cambiano la potenza calcolata, a meno che <code>strict=True</code> (in quel caso interrompono tutto).</p>
+<h4 id="e3-equazioni-principali">E3) Equazioni principali<a class="headerlink" href="#e3-equazioni-principali" title="Permanent link">&para;</a></h4>
+<ol>
+<li><code>Q_m3s = Q / 3_600_000.0</code></li>
+<li><code>m_flow = Q_m3s * rho</code></li>
+<li><code>DeltaT = T_in - T_out</code></li>
+<li><code>P_thermal_W = m_flow * cp * DeltaT</code></li>
+<li><code>P_d_kW = P_thermal_W/1000 if ON else 0</code></li>
+</ol>
+<h4 id="e4-popola-debug">E4) Popola <code>debug</code><a class="headerlink" href="#e4-popola-debug" title="Permanent link">&para;</a></h4>
+<p><div class="highlight"><pre><span></span><code><span class="n">dbg</span><span class="o">.</span><span class="n">update</span><span class="p">(</span>
+    <span class="n">Q_lph</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">u</span><span class="o">.</span><span class="n">Q</span><span class="p">),</span>
+    <span class="n">Q_m3s</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">Q_m3s</span><span class="p">),</span>
+    <span class="n">m_flow_kgps</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">m_flow</span><span class="p">),</span>
+    <span class="n">DeltaT_K</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">DeltaT</span><span class="p">),</span>
+    <span class="n">P_thermal_W</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">P_thermal_W</span><span class="p">),</span>
+    <span class="n">W_p_W</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">u</span><span class="o">.</span><span class="n">W_p</span><span class="p">),</span>
+    <span class="n">W_v_W</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">u</span><span class="o">.</span><span class="n">W_v</span><span class="p">),</span>
+<span class="p">)</span>
+</code></pre></div>
+Si può sempre ricostruire:</p>
+<ul>
+<li>conversioni,</li>
+<li>portata massica,</li>
+<li>salto termico,</li>
+<li>potenza in W,</li>
+<li>consumi elettrici misurati (non usati nel calcolo).</li>
+</ul>
+<h4 id="e5-ritorna-loutput">E5) Ritorna l’output<a class="headerlink" href="#e5-ritorna-loutput" title="Permanent link">&para;</a></h4>
+<div class="highlight"><pre><span></span><code><span class="k">return</span> <span class="n">TerminalsOutputs</span><span class="p">(</span><span class="n">P_d</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">P_d_kW</span><span class="p">),</span> <span class="n">warnings</span><span class="o">=</span><span class="n">warnings</span><span class="p">,</span> <span class="n">debug</span><span class="o">=</span><span class="n">dbg</span><span class="p">)</span>
+</code></pre></div>
+<hr />
+<h2 id="esempi-inclusi-nello-script-_example">Esempi inclusi nello script (<code>_example()</code>)<a class="headerlink" href="#esempi-inclusi-nello-script-_example" title="Permanent link">&para;</a></h2>
+<p>La funzione <code>_example()</code> crea un modello e calcola tre casi:</p>
+<h3 id="1-heating-t_in-t_out">1) Heating (T_in &gt; T_out)<a class="headerlink" href="#1-heating-t_in-t_out" title="Permanent link">&para;</a></h3>
+<p><div class="highlight"><pre><span></span><code><span class="n">T_in</span><span class="o">=</span><span class="mf">45.0</span><span class="p">,</span> <span class="n">T_out</span><span class="o">=</span><span class="mf">40.0</span><span class="p">,</span> <span class="n">Q</span><span class="o">=</span><span class="mf">15000.0</span> <span class="n">l</span><span class="o">/</span><span class="n">h</span><span class="p">,</span> <span class="n">ON_OFF</span><span class="o">=</span><span class="kc">True</span>
+</code></pre></div>
+- ΔT = +5 K ⇒ potenza positiva (riscaldamento)</p>
+<h3 id="2-cooling-t_in-t_out">2) Cooling (T_in &lt; T_out)<a class="headerlink" href="#2-cooling-t_in-t_out" title="Permanent link">&para;</a></h3>
+<p><div class="highlight"><pre><span></span><code><span class="n">T_in</span><span class="o">=</span><span class="mf">7.0</span><span class="p">,</span> <span class="n">T_out</span><span class="o">=</span><span class="mf">12.0</span><span class="p">,</span> <span class="n">Q</span><span class="o">=</span><span class="mf">18000.0</span> <span class="n">l</span><span class="o">/</span><span class="n">h</span><span class="p">,</span> <span class="n">ON_OFF</span><span class="o">=</span><span class="kc">True</span>
+</code></pre></div>
+- ΔT = −5 K ⇒ potenza negativa (raffrescamento)</p>
+<h3 id="3-off">3) OFF<a class="headerlink" href="#3-off" title="Permanent link">&para;</a></h3>
+<p><div class="highlight"><pre><span></span><code><span class="n">ON_OFF</span><span class="o">=</span><span class="kc">False</span>
+</code></pre></div>
+- Potenza forzata a 0 kW anche se le temperature e la portata suggerirebbero un trasferimento termico.</p>
+<hr />
+<h2 id="note-ingegneristiche">Note ingegneristiche<a class="headerlink" href="#note-ingegneristiche" title="Permanent link">&para;</a></h2>
+<ul>
+<li>La scelta <span class="arithmatex">\(\Delta T = T_{in} - T_{out}\)</span> implica:</li>
+<li><strong>heating:</strong> il fluido cede calore → si raffredda → <span class="arithmatex">\(T_{in} &gt; T_{out}\)</span> → ΔT&gt;0 → P&gt;0</li>
+<li><strong>cooling:</strong> il fluido assorbe calore → si scalda → <span class="arithmatex">\(T_{in} &lt; T_{out}\)</span> → ΔT&lt;0 → P&lt;0</li>
+</ul>
+<hr />
+<h2 id="esecuzione">Esecuzione<a class="headerlink" href="#esecuzione" title="Permanent link">&para;</a></h2>
+<p>Lo script esegue <code>_example()</code> se lanciato direttamente:</p>
+<div class="highlight"><pre><span></span><code>python<span class="w"> </span>your_script.py
+</code></pre></div>
+<p>Output atteso:</p>
+<ul>
+<li>Stampa la potenza <code>P_d</code> in kW</li>
+<li>Stampa eventuali warning</li>
+<li>Stampa (per il primo esempio) i dettagli <code>debug</code></li>
+</ul>
+<hr />
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "content.action.edit"], "search": "../assets/javascripts/workers/search.07f07601.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.56dfad97.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
